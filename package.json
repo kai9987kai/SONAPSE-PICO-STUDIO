@@ -1,0 +1,25 @@
+{
+  "name": "sonapse-pico-studio",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "compile": "python scripts/compile.py",
+    "build": "node scripts/build.mjs",
+    "start": "python -m http.server 8872 --bind 127.0.0.1 --directory dist",
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify.mjs",
+    "browser": "python tests/browser.py"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "lucide": "1.92.0",
+    "prettier": "3.10.3"
+  }
+}

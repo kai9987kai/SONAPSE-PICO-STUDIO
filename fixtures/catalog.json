@@ -1,0 +1,780 @@
+{
+  "asOf": "2026-12-15",
+  "purpose": "Offline discovery snapshot. Revisions and file checksums, not blanket execution or redistribution approvals.",
+  "github": [
+    {
+      "repository": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT",
+      "commit": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+      "license": "MIT",
+      "sha256": {
+        "LICENSE": "902f669d9a849fbba13d8e38e6b57320501796294ec983c318d83216b422600e",
+        "README.md": "40ee6030aec463dadccd25e1064c840dab7d347b3e331befa7e5c70d8c3ff6cd",
+        "src/ascent/env.py": "2a34fbe373154d9783747b69d6fbb0c2b6eb7cc1e36783a2282a51d7729b6c2d",
+        "src/ascent/train.py": "9e65170049df22e8028d9a030a2662e7bc7e23faf745d574378d918814e16614",
+        "src/ascent/pico.py": "c29fe78377a5b9352a10ea4484e2228c1b6da4847a672b1794cf1f2fd5619a79",
+        "src/ascent/policy.py": "af388364a6e106e7af0409371f000b41edccde5992a11c14fd7132665c71bd37",
+        "src/ascent/runtime/ptrc.py": "8e8a5149aa6ade527f2f86b08cc83d243a18727f9a297a468f0114acaadf2078",
+        "tests/test_runtime_c.py": "61bd54efb3e7465cc6a8fa95ddd996a1d2839c910f49eb29fc8ebcfff3bd83a6",
+        "reports/V03_RUNTIME_BENCHMARKS.md": "de9b7dc66f0a5f30ddc352ddc1e983cc47678270eea4130b301651d48147eea5",
+        "models/finalists/MANIFEST.json": "c8c8b0e514c08900787ff9f71e070c6aa3783ba9d8b6c4ba33452bff4eaa359e",
+        "models/baselines/pico1_teacher.pico": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+        "evidence/traces/ascent_core28_5k_test0_50.ptrc": "289b6b3bbccd80c6e55e7dee024c0111f4fb14d46ad7ec1a83b75243d80e25f3",
+        "evidence/traces/ascent_core28n_5k_test0_50.ptrc": "3f17d0919bbeae4117cbe36bff4819ca290e25ffa1f1c23cbc14b9ae2aaf3b6d",
+        "evidence/traces/ascent_micro14_2k5_test0_50.ptrc": "a6770517a7ddbfec4c4079a7ea79bfc9f8f48c1870e48c1cb9a0f39d91c486dd",
+        "evidence/traces/ascent_nano9_1k_test0_50.ptrc": "c11ac02bd7681d3a84e6d9f304b730556a0d26a93e8327e7179c57f50599d965",
+        "evidence/traces/ascent_pico4_512_test0_50.ptrc": "6c1b7b7f23463db1dc13d4498b60dd4c0ff6f4415f7ad4e5aa2e0e23fddefcc4",
+        "evidence/traces/ascent_plus52_10k_test0_50.ptrc": "11637bdd63ca79521dd5966adb08a1833e7dd6cc4b7e65527d9937c407ac2c71",
+        "evidence/traces/core37_v2i3_test0_50.ptrc": "24fd78e03bf16544b1a1cde55157d8e29314e1ebc8d420af2be0fc1e9b9e2952",
+        "evidence/traces/core48_v2i2_test0_50.ptrc": "48abfb4d63d645d9b7f1e46b32e4e43218b95a6d0984993b7e9bd36f4a24baf3",
+        "evidence/traces/micro21_v2i3_test0_50.ptrc": "3d3fa13427e3f9398ba8f2728179a9d8a7090ebf0649e2f141e582775ef4f909",
+        "evidence/traces/nano12_v2i2_test0_50.ptrc": "6d8f4706902420b8dfa3df8781d08f4910fc212ea8bb93a84632823055985e70",
+        "evidence/traces/pico1_teacher_test0_50.ptrc": "6872e89feb5f3f6d40d90c436b4efb3afcad2d413cfc7ac5a7382c8fa48db2dc",
+        "evidence/traces/pico6_v2i2_test0_50.ptrc": "1f3ea091085a1084d83d06e36d9f917ff3040a4748c5cc7d25b78ac0a2e844b3",
+        "models/finalists/ascent_core28_5k.pico": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+        "models/finalists/ascent_core28n_5k.pico": "0d1fadc130a7ec8e43e65e1995aab751cfe2a7c89b9f00a1cbbd3cee2b69849c",
+        "models/finalists/ascent_micro14_2k5.pico": "e79dbd86343cc5e2efac73a8bb7e086b62434f2cc26d453daaab3827cdcac01e",
+        "models/finalists/ascent_nano9_1k.pico": "4f469d2ed035bb5801cf5bdd4844d0da3b5844a121eac5ceb8cded689ab160de",
+        "models/finalists/ascent_pico4_512.pico": "affa9c2ebee7c0cf04c53651c7f1b4a383224f7943bec69f1ccd6a966a9bd58b",
+        "models/finalists/ascent_plus52_10k.pico": "a55a4b2df591f9af3b1aa8ad8f11d8f2422aa3ba0141db29ec0d6f036d2ddce7",
+        "src/ascent/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "repository": "https://github.com/kai9987kai/SONAPSE-central",
+      "commit": "b7f519ed9e98eb77d462718308eca19b36c8f5bb",
+      "license": "MIT",
+      "sha256": {
+        "LICENSE": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+        "README.md": "5509032c3b1c12def7e8842c0cbdbc3393df48d61ae14ec1604597ad8022f672",
+        "RESEARCH_INDEX.md": "9faca4bc2edf73c503e0d14e4ba57c761d83662185b5044113466567bf72c667",
+        "research/architectures.json": "541c2072ed5d9d6d9812a18b607d1b3b73bbf2fd6dcd7e018728e2f50fda5422",
+        "research/campaign_iv/reports/CAMPAIGN_IV_SCIENTIFIC_RESULTS.md": "3f9ee458c9218333d47ad79accb28ec3329a3eee223771464ba364be8dee943c",
+        "research/sonapse_lineage.json": "baabd08eff6562f694c195f0b947430bf4b89d3729828c3aed8270b2c9f6011f",
+        "research/campaign_iii/analyze_connectome_seeds.py": "97945c0a9e116d406ddc641872648fd78ab3f765f7e6d689acb53642e3ee5947",
+        "packages/nexus_research/tests/test_nexus.py": "8021f2b5cd7689acb513d6692762158a0d82cdb0e87dbcf76a526338ffcd2869",
+        "research/campaign_iii/reports/connectome_seed_robustness.json": "2bc266ce263499a1bb4bac11a245b88e826637c4a70cd5fc51b42bc6a9a70773"
+      }
+    },
+    {
+      "repository": "https://github.com/kai9987kai/SUPERMIX-central",
+      "commit": "7e037f979b61897d0368dc91699757bceb01a34e",
+      "license": "MIT",
+      "sha256": {
+        "LICENSE": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+        "README.md": "643e2cc086b4b8347e66ab0f970dd88b438aa9d5df9b1b073fdc49cea147b22b",
+        "RESEARCH_INDEX.md": "721a4f39e9547667416f29f912757175d0ac1df1d1e56c74cda209bd591214ad",
+        "research/architectures.json": "541c2072ed5d9d6d9812a18b607d1b3b73bbf2fd6dcd7e018728e2f50fda5422",
+        "research/campaign_iv/reports/CAMPAIGN_IV_SCIENTIFIC_RESULTS.md": "3f9ee458c9218333d47ad79accb28ec3329a3eee223771464ba364be8dee943c",
+        "research/supermix_lineage.json": "729f033219666ebc65097d739cc1e55cdb0e6b8a261cc7b485e097e032dfe0dc",
+        "research/campaign_iv/supermix_eval_sets/FREEZE.json": "e7ccd049eec7dffb26bf3eb20f7cd17edc7df9650473ddb963a030520da72dba",
+        "research/campaign_iv/supermix_unseen_eval.py": "e773fb77b2086877ec9e75488e1acd0a8f6d126208a7b86a9dba916ca9becc80"
+      }
+    }
+  ],
+  "huggingFace": {
+    "account": "Kai9987kai",
+    "models": [
+      {
+        "id": "Kai9987kai/CROSSWIRE",
+        "revision": "450ac2f8dbd39d9eff831cf0227275299e7247ea",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 175
+      },
+      {
+        "id": "Kai9987kai/GEOMETRIA-SIM-Cloth-Workbench",
+        "revision": "0834c5436bce08b2560976bd8f3132c9bcfd62b0",
+        "licenseTags": [],
+        "files": 11
+      },
+      {
+        "id": "Kai9987kai/Graft-brain",
+        "revision": "e275966ab84b58fb9edd2482590299e06334a5b7",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 20
+      },
+      {
+        "id": "Kai9987kai/NEUROGRAFT",
+        "revision": "bd92dbd19f6d66d25fefc3ee5fe41be22ffc22f1",
+        "licenseTags": [],
+        "files": 1285
+      },
+      {
+        "id": "Kai9987kai/Neural-digital-twin",
+        "revision": "9d558fbe5ec4e0e7426a4b189c6ce95f3df2f397",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 7
+      },
+      {
+        "id": "Kai9987kai/Pico2-Prometheus",
+        "revision": "50abd8aa27e74ed7c48c53d5034443c5465f3780",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 64,
+        "picoNamedFiles": [
+          "models/pico2_micro_gru24.pico",
+          "models/pico2_micro_robust.pico",
+          "models/pico2_micro_v2.pico",
+          "models/pico2_prime.pico",
+          "models/pico2_prime_v2.pico"
+        ],
+        "sha256": {
+          "LICENSE": "a13bd75b1190f672b98a551a5995f23c2b4cc5d9cd33e95ba465d3994358bdf2",
+          "models/pico2_micro_gru24.pico": "bfd4e0f8f78688d0f457af7a2b8aa0abcd71a5c103ab2b3ffc87eb217e926e92",
+          "models/pico2_micro_robust.pico": "92f6f855abfd46222f53d9d6bad34e1917ad82a23ffdb5d74afef2fc3e5618c9",
+          "models/pico2_micro_v2.pico": "69290c4b48dbe9ada202c3de23ff3f7c5ec762b72196e5ce6ef2a40166e409ac",
+          "models/pico2_prime.pico": "5d083461d39ee8ba10f7a738d890934a02ddadb19f0ae82a61cae2959498eb39",
+          "models/pico2_prime_v2.pico": "3ee064d077405c3c6fff1fa34566c246dc09e8da4dda7e45ea5cc5b40fdc2e12",
+          "README.md": "e2329bb8ef7bb883a63fef825a63e91e1e27220eabac4b324d5bb862d87fde5f"
+        }
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-AXIOM",
+        "revision": "e2b09557583a6a4b92aa03e5ec6293658b9e6b69",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 52
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-CHECKPOINTS",
+        "revision": "b1ae8a2bf615e5e5bed37f071da5808cadc0cad2",
+        "licenseTags": [],
+        "files": 29,
+        "examples": [
+          "checkpoints/a053104ae63dc7f8_tidal_core.pt",
+          "checkpoints/ef71d2be52791460_connectome_latest.npz"
+        ]
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-CONFLUENCE",
+        "revision": "fda234fecd4240fb63816c2ea802d84799303b00",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 17
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-MICROLEX",
+        "revision": "343e56709fbdcc5938b8312f0e74be3b07501d37",
+        "licenseTags": [
+          "cc0-1.0"
+        ],
+        "files": 8
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-MORPHOGENESIS",
+        "revision": "361a6fd88918ce78518df737df7c74fc26761ea7",
+        "licenseTags": [
+          "apache-2.0"
+        ],
+        "files": 1573
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-NEXUS",
+        "revision": "c20d5c42774946ba4c96b553b03fbca95f2425c8",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 24
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-ORIGIN",
+        "revision": "1e6c86d005d35abd841de9b64c7bbe4f354cba55",
+        "licenseTags": [
+          "apache-2.0"
+        ],
+        "files": 119
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-PICO-1",
+        "revision": "6f08b336d74b6bbbe921de0713c2ad3f4f9f1727",
+        "licenseTags": [],
+        "files": 9,
+        "picoNamedFiles": [
+          "model.pico"
+        ],
+        "sha256": {
+          "model.pico": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+          "README.md": "4073e01c06445062ced7664bbe1ec6451bc4187c6ee12fce1858fd58819fbc1c"
+        }
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-PICO-ASCENT",
+        "revision": "a7b9e11e07ecd4b0dd43efad0095af1e4a280f7e",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 104,
+        "picoNamedFiles": [
+          "baselines/pico1_teacher.pico",
+          "finalists/ascent_core28_5k.pico",
+          "finalists/ascent_core28n_5k.pico",
+          "finalists/ascent_micro14_2k5.pico",
+          "finalists/ascent_nano9_1k.pico",
+          "finalists/ascent_pico4_512.pico",
+          "finalists/ascent_plus52_10k.pico",
+          "students/abl_init_random.pico",
+          "students/abl_no_dagger.pico",
+          "students/abl_ptq_only.pico",
+          "students/cl_dense_ewc_s0.pico",
+          "students/cl_dense_ewc_s1.pico",
+          "students/cl_dense_ewc_s2.pico",
+          "students/cl_dense_naive_s0.pico",
+          "students/cl_dense_naive_s1.pico",
+          "students/cl_dense_naive_s2.pico",
+          "students/cl_dense_replay_s0.pico",
+          "students/cl_dense_replay_s1.pico",
+          "students/cl_dense_replay_s2.pico",
+          "students/core28_v1.pico",
+          "students/core28_v1_noise.pico",
+          "students/core28_v1_noise_s1.pico",
+          "students/core28_v1_noise_s2.pico",
+          "students/core28_v1_s1.pico",
+          "students/core28_v1_s2.pico",
+          "students/core37_v2i3.pico",
+          "students/core48_v2i2.pico",
+          "students/core_s0.pico",
+          "students/core_teacherlabel_s0.pico",
+          "students/micro14_v1.pico",
+          "students/micro14_v1_s1.pico",
+          "students/micro14_v1_s2.pico",
+          "students/micro21_v2i3.pico",
+          "students/mpmc28_s0.pico",
+          "students/mpmc28_s1.pico",
+          "students/mpmc28_s2.pico",
+          "students/nano12_v2i2.pico",
+          "students/nano9_v2i3.pico",
+          "students/nano9_v2i3_s1.pico",
+          "students/nano9_v2i3_s2.pico",
+          "students/pico4_v2i3.pico",
+          "students/pico4_v2i3_s1.pico",
+          "students/pico4_v2i3_s2.pico",
+          "students/pico6_v2i2.pico",
+          "students/plus52_v2i4.pico",
+          "students/plus52_v2i4_s1.pico",
+          "students/plus52_v2i4_s2.pico",
+          "students/smoke.pico"
+        ]
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-PICO2",
+        "revision": "9d8dd83788f73e90511cc74ba48591fe43205ce9",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 13
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-SUPERMIX-AION",
+        "revision": "220daa9eceffee99db083f8a4c3c7e3819ae3634",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 105,
+        "picoNamedFiles": [
+          "exports/family/AION-NANO.pico",
+          "exports/family_scale_floor/AION-NANO.pico",
+          "models/upstream_baselines/ascent_core28_5k.pico",
+          "models/upstream_baselines/connectome_mixed.pico",
+          "models/upstream_baselines/pico1_teacher.pico"
+        ],
+        "sha256": {
+          "exports/family/AION-NANO.pico": "b10bd8a89a94d07456244f1acea788bb8249721b20c14a0e5779c7c3961d0f83",
+          "exports/family_scale_floor/AION-NANO.pico": "b10bd8a89a94d07456244f1acea788bb8249721b20c14a0e5779c7c3961d0f83",
+          "LICENSE": "40d4e2ab53bcfb5e756bab3a7596c67fc14bc71e1d6946fb5344b19feeb16b68",
+          "NOTICE": "42f00eff8f62dd9204fa79a7bb05b64d7ecb47ddbb1aa0646e4850795237c8de",
+          "README.md": "88e85a6b56f1b9966eb6226894bb625a701c289d3370c72f10a9846ed03641a3",
+          "SHA256SUMS": "7dd8e1991545451763db342587f0bb73dc8375f951c2f49c737cd50b16a1b959"
+        }
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-SUPERMIX-APEX",
+        "revision": "b33ae0c8b5b1fc785caaab5940134cf90b0bfe68",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 248,
+        "picoNamedFiles": [
+          "project/baselines/vendor/ascent/models/finalists/ascent_core28_5k.pico",
+          "project/baselines/vendor/pico/exports/pico-1/model.pico"
+        ]
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-SUPERMIX-GEOMETRIA",
+        "revision": "bce1aa3b30d278d8984a80f81d91eed8e27f17da",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 19
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-SUPERMIX-OMEGACORE",
+        "revision": "02cfbcb5bb5b7edc030958fe808725fe5cd41d78",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 53
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-SUPERMIX-POLYMORPH",
+        "revision": "126a951c5f5d9c0f40b78076747927324088c012",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 44
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-SUPERMIX-PROMETHEAN",
+        "revision": "73ec0f91f6c319f335e870be8ce3779653f8df8f",
+        "licenseTags": [],
+        "files": 5
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-SUPERMIX-PROMETHEUS-PRIME",
+        "revision": "8b28dc46f2a5e970d2a45c8a39a6b2930bee3eb3",
+        "licenseTags": [
+          "apache-2.0"
+        ],
+        "files": 139,
+        "picoNamedFiles": [
+          "checkpoints/upstream_baselines/ascent_core28_5k.pico",
+          "checkpoints/upstream_baselines/pico1_teacher.pico",
+          "exports/prometheus_micro_h40.pico",
+          "exports/prometheus_micro_h96_adaptive.pico",
+          "exports/prometheus_nano_h32.pico",
+          "exports/prometheus_nano_sub5k_h24.pico",
+          "runtime_c99/fixtures/connectome_mixed.pico",
+          "runtime_c99/fixtures/gru_quant_bias.pico"
+        ],
+        "sha256": {
+          "exports/prometheus_micro_h40.pico": "5d4e6340fa3f7c4999296aa1e9a36ba8aeaa210042b21114b70a0d8a65a1b0e8",
+          "exports/prometheus_micro_h96_adaptive.pico": "5b75039967cfd6060f457159530c436137c7b558003bbfea5c0a0491f198aa13",
+          "exports/prometheus_nano_h32.pico": "0b4ba037549189e539105d5bf262981fa18af9bb8a476550f4c5491a91d60f3e",
+          "exports/prometheus_nano_sub5k_h24.pico": "9719bda7f88197c985854f94ed8f971a54ae82f5098075f482c33774879543b3",
+          "LICENSE": "a0348a0da956aeb09e5130637d9efcd787fd7350aa3e5dcdef8cbbdb27d96ff4",
+          "README.md": "d757ad325d7d074789ef974d61b6db7c10804030a7d30b9438a7c26382d356ec",
+          "RELEASE-SHA256SUMS": "6366d0344f7617d50552748380176b49994e23ac06255b4696a15003cdedcb15"
+        }
+      },
+      {
+        "id": "Kai9987kai/SUPERMIX-CHECKPOINTS",
+        "revision": "c6c9b60ef8ad9ac3f33ca37362a81fe2ea5bb5f8",
+        "licenseTags": [],
+        "files": 33,
+        "examples": [
+          "checkpoints/3293c9f60bb70f88_malecns_modules_64.pre_stratify.npz",
+          "checkpoints/621c33e14b4663b4_supermix_moe_latest.pt",
+          "checkpoints/673bbfbc4613c06b_supermix_moe_latest.pt",
+          "checkpoints/7683f14018e9659c_malecns_modules_64.npz",
+          "checkpoints/7769370d01c9adc6_supermix_moe_latest.pt",
+          "checkpoints/997a15628db553b3_supermix_moe_latest.pt",
+          "checkpoints/e2509467ad654265_supermix_moe_latest.pt"
+        ]
+      },
+      {
+        "id": "Kai9987kai/Sonapse-LAB",
+        "revision": "ad974f34330bd5f3c4355d198197faee750097d9",
+        "licenseTags": [
+          "apache-2.0"
+        ],
+        "files": 1448
+      },
+      {
+        "id": "Kai9987kai/Supermix-Aether",
+        "revision": "bf8ad08fc6ae7c4484a323b8cf30ce164911ce31",
+        "licenseTags": [],
+        "files": 103
+      },
+      {
+        "id": "Kai9987kai/Supermix-Poseidon",
+        "revision": "786d72560a814b0df9ffd2ce3504c186e7044841",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 598
+      },
+      {
+        "id": "Kai9987kai/Supermix-Tether",
+        "revision": "56638023e604b53b0fc155c86f78759089cc7e0e",
+        "licenseTags": [],
+        "files": 146
+      },
+      {
+        "id": "Kai9987kai/archimedes-final-model",
+        "revision": "e0d6aba2ded9d55202f88e0a077c5322b872c2d1",
+        "licenseTags": [
+          "apache-2.0"
+        ],
+        "files": 4
+      },
+      {
+        "id": "Kai9987kai/omni-collective-v48-frontier",
+        "revision": "f28e6ae67b545858e51e5091438788532ea0e92a",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 5
+      },
+      {
+        "id": "Kai9987kai/sonapse-evo",
+        "revision": "d3b48a06603df58a77018abde6a14433b3a21a67",
+        "licenseTags": [
+          "apache-2.0"
+        ],
+        "files": 104
+      },
+      {
+        "id": "Kai9987kai/supermix-expanse",
+        "revision": "1227254ec554296e8247b2a51a0faaf48da43aa2",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 100
+      },
+      {
+        "id": "Kai9987kai/supermix-historical-milestones",
+        "revision": "700b97fe93ef022da4a80c099a933cdfcc69285d",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 66
+      },
+      {
+        "id": "Kai9987kai/supermix-math-equation-micro-v1",
+        "revision": "522ae2212cd6011e55c5a49fc9975f9b40d0dd47",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 7
+      },
+      {
+        "id": "Kai9987kai/supermix-omni-collective-v1",
+        "revision": "f4d06346cc6d4519d8ba38915e7d2d8d73fb0aca",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 9
+      },
+      {
+        "id": "Kai9987kai/supermix-omni-collective-v2-frontier",
+        "revision": "59134de32308d42fbd1741cc997855eeacf00e10",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 10
+      },
+      {
+        "id": "Kai9987kai/supermix-omni-collective-v4-frontier",
+        "revision": "81700cde79e19388f6f8e70594988a168d6a31cc",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 11
+      },
+      {
+        "id": "Kai9987kai/supermix-omni-collective-v41-frontier",
+        "revision": "71dec11ddbb6218d70c532cdd533c00bef73836d",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 17
+      },
+      {
+        "id": "Kai9987kai/supermix-omni-collective-v5-frontier",
+        "revision": "3b6ab6c7b57f9661cf906cbddcc9237d230159da",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 12
+      },
+      {
+        "id": "Kai9987kai/supermix-omni-collective-v7-frontier",
+        "revision": "9341f14bfee638d9e4ca9204139ddfef99a19066",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 14
+      },
+      {
+        "id": "Kai9987kai/supermix-titan-dreamer-v43",
+        "revision": "8fa7564b954b1c0dd9b442fd6dd89b651585f82a",
+        "licenseTags": [],
+        "files": 4
+      },
+      {
+        "id": "Kai9987kai/supermix-v100",
+        "revision": "e00673eee29e54af477cb62190e804f7a71f7d17",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 307
+      },
+      {
+        "id": "Kai9987kai/supermix-v101",
+        "revision": "5cf3f0cca1565caca26b519f37999a60bdaf51d6",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 305
+      },
+      {
+        "id": "Kai9987kai/supermix-v102",
+        "revision": "0c2cbd33a1e76598a2e43fc970bc5c8d7646a39a",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 363
+      },
+      {
+        "id": "Kai9987kai/supermix-v103",
+        "revision": "ea1a8f4812f28bb41cd3d7dfbf557891f7cc5e65",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 364
+      },
+      {
+        "id": "Kai9987kai/supermix-v107",
+        "revision": "428941fefc0ce17b6b7800d44bc26e3c28295de5",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 425
+      },
+      {
+        "id": "Kai9987kai/supermix-v33-frontier",
+        "revision": "4e5bd6c4cc915187616e1bcc0826e86e990f3cf0",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 8
+      },
+      {
+        "id": "Kai9987kai/supermix-v38-native-image-xlite-fp16",
+        "revision": "7579f4ae091b5e254aa79230980dfc33e518cf1e",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 11
+      },
+      {
+        "id": "Kai9987kai/supermix-v39-frontier-reasoning-plus",
+        "revision": "e06d618a527846de5ceba2acd2c73c26e00e9b9f",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 11
+      },
+      {
+        "id": "Kai9987kai/supermix-v56-latent-state-reasoner",
+        "revision": "b6e7b2ac456d217733a92a65c8225db65fed23b7",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 13
+      },
+      {
+        "id": "Kai9987kai/supermix-v57-mimomix-talk",
+        "revision": "f13a94929454182abaa75a5c890b8a8c775a3e6d",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 11
+      },
+      {
+        "id": "Kai9987kai/supermix-v74",
+        "revision": "6aaa94a64db229ab508ca5f9b155493451921084",
+        "licenseTags": [],
+        "files": 13
+      },
+      {
+        "id": "Kai9987kai/supermix-v80",
+        "revision": "fd32dda050561b435f1a22d2cb2e8659f201322e",
+        "licenseTags": [],
+        "files": 16
+      },
+      {
+        "id": "Kai9987kai/supermix-v86",
+        "revision": "b66fa1dcd77bfdfc2fc01963533fa6e81ba391ee",
+        "licenseTags": [],
+        "files": 20
+      },
+      {
+        "id": "Kai9987kai/supermix-v87",
+        "revision": "4249d971a8b87bf678bb929c987df80f4bf54de4",
+        "licenseTags": [],
+        "files": 29
+      },
+      {
+        "id": "Kai9987kai/supermix-v88",
+        "revision": "c8b717afc491b80421e4667d2469d77ea6b9351d",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 357
+      },
+      {
+        "id": "Kai9987kai/supermix-v89",
+        "revision": "c2527252a16653852ef76f90974ca18706aef606",
+        "licenseTags": [],
+        "files": 30
+      },
+      {
+        "id": "Kai9987kai/supermix-v91",
+        "revision": "9ea711e3964882fb4ad11691f41c3e928c0d4e18",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 368
+      },
+      {
+        "id": "Kai9987kai/supermix-v93",
+        "revision": "dca70d827e05e9f88b571b443a25097d6fc4ed48",
+        "licenseTags": [],
+        "files": 44
+      },
+      {
+        "id": "Kai9987kai/supermix-v96",
+        "revision": "1ce9bf42d3ecdeea9511981a0bc6442a40619257",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 364
+      },
+      {
+        "id": "Kai9987kai/supermix-v97",
+        "revision": "9deed6cd34ef02bd38d65a7f322fbc671067fafd",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 360
+      },
+      {
+        "id": "Kai9987kai/supermix-v98",
+        "revision": "f8ccebf1207b2430f23042965d21d300e90668c9",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 362
+      },
+      {
+        "id": "Kai9987kai/supermix-v99-cognitive-fabric",
+        "revision": "9c0a37c6bbcb8d0b888aa937080bf62531a7ed22",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 398
+      }
+    ],
+    "datasets": [
+      {
+        "id": "Kai9987kai/SONAPSE-PICO-ASCENT-Evidence",
+        "revision": "ad7984b1c3de6069af1b01f2efbf652bf94e786c",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 156,
+        "formats": {
+          ".csv": 21,
+          ".json": 47,
+          ".jsonl": 1,
+          ".md": 53,
+          ".parquet": 21,
+          ".ptrc": 12
+        }
+      },
+      {
+        "id": "Kai9987kai/SONAPSE-SUPERMIX-APEX",
+        "revision": "a9320999bd99c6fb643f568fb7e9466504726b28",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 19,
+        "formats": {
+          ".json": 2,
+          ".md": 1,
+          ".npz": 1,
+          ".py": 11,
+          ".toml": 1
+        }
+      },
+      {
+        "id": "Kai9987kai/supermix-conversation-datasets",
+        "revision": "6762a5b8806017a2a94a339a4975853596f01b63",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 8,
+        "formats": {
+          ".jsonl": 6,
+          ".md": 1
+        }
+      },
+      {
+        "id": "Kai9987kai/supermix-dataproject",
+        "revision": "6372cd07d98afe70502529d942ac068e2be63c5b",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 186,
+        "formats": {
+          ".json": 37,
+          ".md": 31,
+          ".parquet": 114,
+          ".txt": 2,
+          ".zip": 1
+        }
+      },
+      {
+        "id": "Kai9987kai/supermix-model-zoo",
+        "revision": "657f0cb95b70994ba7e1e640fb581259293a7edd",
+        "licenseTags": [],
+        "files": 39,
+        "formats": {
+          ".json": 1,
+          ".md": 1,
+          ".zip": 36
+        }
+      },
+      {
+        "id": "Kai9987kai/supermix-science-vision-dataset",
+        "revision": "a95f680ad909369b43fa129189b9bf3993d08204",
+        "licenseTags": [
+          "other"
+        ],
+        "files": 16,
+        "formats": {
+          ".csv": 1,
+          ".json": 1,
+          ".jsonl": 1,
+          ".md": 1,
+          ".png": 11
+        }
+      },
+      {
+        "id": "Kai9987kai/supermix-studio-desktop-installer",
+        "revision": "d4371928dd1b237c20f72ac4ba318ca8b8097126",
+        "licenseTags": [
+          "mit"
+        ],
+        "files": 14,
+        "formats": {
+          ".exe": 2,
+          ".json": 4,
+          ".md": 1,
+          ".pdf": 1,
+          ".png": 1,
+          ".pth": 3,
+          ".txt": 1
+        }
+      }
+    ]
+  }
+}

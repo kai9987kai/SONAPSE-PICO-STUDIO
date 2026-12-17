@@ -1,0 +1,197 @@
+{
+  "observed": "2026-12-15T06:42:12.878Z",
+  "platform": "win32",
+  "arch": "arm64",
+  "node": "v24.13.1",
+  "zig": "0.17.1",
+  "pin": "fcbd0ab6135b6fb0a87cca4f652d09269583e6b0",
+  "tests": [
+    {
+      "model": {
+        "file": "models/connectome.pico",
+        "sha256": "6a422679f9ff9dba12ed80eb5308228eb7c56d9f898149c0ebb377e104fe4511"
+      },
+      "status": 1,
+      "stdout": [
+        "[PASS] SHA-256 NIST vector ('abc')",
+        "[PASS] IEEE-754 f16 edge cases (0, 1, -2, max, min-subnormal, inf, nan)",
+        "[PASS] SHA-256 NIST vectors (empty, 448-bit two-block padding, 1,000,000 x 'a')",
+        "[PASS] IEEE-754 f16 -> f32 exhaustive check (all 65,536 encodings)",
+        "[PASS] API contract (NULL args, short buffers, bad version, bad header length)",
+        "[PASS] Sequence inference (bit-exact actions, logits and state in both modes)",
+        "[PASS] Compact inference (bit-exact replay, scratch 116 -> 62 floats)",
+        "[PASS] Checkpoints (cross-mode restore, corruption and model mismatch)",
+        "[PASS] Shared agent sessions (bit-exact interleaving, batches and checkpoint exchange)",
+        "[PASS] Agent behaviour (FP32/PACKED agreement, deterministic reset, state snapshot/restore)",
+        "[PASS] Loader robustness (403 truncations rejected, 1000 mutated buffers handled safely)"
+      ],
+      "stderr": "FAIL: MMAP_STREAM weight heap not strictly lower than PACKED (1636 vs 1661)"
+    },
+    {
+      "model": {
+        "file": "models/bias.pico",
+        "sha256": "8574993b9333eba71bec2e277b34543861289be3fe97bafa0acd8af5907ca322"
+      },
+      "status": 1,
+      "stdout": [
+        "[PASS] SHA-256 NIST vector ('abc')",
+        "[PASS] IEEE-754 f16 edge cases (0, 1, -2, max, min-subnormal, inf, nan)",
+        "[PASS] SHA-256 NIST vectors (empty, 448-bit two-block padding, 1,000,000 x 'a')",
+        "[PASS] IEEE-754 f16 -> f32 exhaustive check (all 65,536 encodings)",
+        "[PASS] API contract (NULL args, short buffers, bad version, bad header length)",
+        "[PASS] Sequence inference (bit-exact actions, logits and state in both modes)",
+        "[PASS] Compact inference (bit-exact replay, scratch 40 -> 12 floats)",
+        "[PASS] Checkpoints (cross-mode restore, corruption and model mismatch)",
+        "[PASS] Shared agent sessions (bit-exact interleaving, batches and checkpoint exchange)",
+        "[PASS] Agent behaviour (FP32/PACKED agreement, deterministic reset, state snapshot/restore)",
+        "[PASS] Loader robustness (403 truncations rejected, 1000 mutated buffers handled safely)"
+      ],
+      "stderr": "FAIL: MMAP_STREAM weight heap not strictly lower than PACKED (518 vs 523)"
+    }
+  ],
+  "scalar": {
+    "config": "No LLVM reduction flags on baseline",
+    "model": {
+      "file": "models/pico1.pico",
+      "sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5"
+    },
+    "fixture": {
+      "file": "fixtures/pico1.ptrc",
+      "sha256": "6872e89feb5f3f6d40d90c436b4efb3afcad2d413cfc7ac5a7382c8fa48db2dc"
+    },
+    "wasm": {
+      "file": "native/build/scalar.wasm",
+      "sha256": "8dd80ce8f1be1258174680b29b5412cbe0500cfa70801ae49f669e7ad3fdc304"
+    },
+    "results": [
+      {
+        "mode": 0,
+        "compact": false,
+        "steps": 1952,
+        "mismatches": 0,
+        "maxError": 0.0000133514404296875,
+        "meanError": 0.000001196732570905788,
+        "pass": false,
+        "first": {
+          "seed": 2000008,
+          "step": 432,
+          "error": 0.000011444091796875,
+          "action": 0,
+          "expected": 0
+        }
+      },
+      {
+        "mode": 0,
+        "compact": true,
+        "steps": 1952,
+        "mismatches": 0,
+        "maxError": 0.0000133514404296875,
+        "meanError": 0.000001196732570905788,
+        "pass": false,
+        "first": {
+          "seed": 2000008,
+          "step": 432,
+          "error": 0.000011444091796875,
+          "action": 0,
+          "expected": 0
+        }
+      },
+      {
+        "mode": 1,
+        "compact": false,
+        "steps": 1952,
+        "mismatches": 0,
+        "maxError": 0.0000133514404296875,
+        "meanError": 0.000001205954668264775,
+        "pass": false,
+        "first": {
+          "seed": 2000016,
+          "step": 708,
+          "error": 0.000011444091796875,
+          "action": 3,
+          "expected": 3
+        }
+      },
+      {
+        "mode": 1,
+        "compact": true,
+        "steps": 1952,
+        "mismatches": 0,
+        "maxError": 0.0000133514404296875,
+        "meanError": 0.000001205954668264775,
+        "pass": false,
+        "first": {
+          "seed": 2000016,
+          "step": 708,
+          "error": 0.000011444091796875,
+          "action": 3,
+          "expected": 3
+        }
+      },
+      {
+        "mode": 2,
+        "compact": false,
+        "steps": 1952,
+        "mismatches": 0,
+        "maxError": 0.0000133514404296875,
+        "meanError": 0.000001205954668264775,
+        "pass": false,
+        "first": {
+          "seed": 2000016,
+          "step": 708,
+          "error": 0.000011444091796875,
+          "action": 3,
+          "expected": 3
+        }
+      },
+      {
+        "mode": 2,
+        "compact": true,
+        "steps": 1952,
+        "mismatches": 0,
+        "maxError": 0.0000133514404296875,
+        "meanError": 0.000001205954668264775,
+        "pass": false,
+        "first": {
+          "seed": 2000016,
+          "step": 708,
+          "error": 0.000011444091796875,
+          "action": 3,
+          "expected": 3
+        }
+      },
+      {
+        "mode": 3,
+        "compact": false,
+        "steps": 1952,
+        "mismatches": 0,
+        "maxError": 0.0000133514404296875,
+        "meanError": 0.000001205954668264775,
+        "pass": false,
+        "first": {
+          "seed": 2000016,
+          "step": 708,
+          "error": 0.000011444091796875,
+          "action": 3,
+          "expected": 3
+        }
+      },
+      {
+        "mode": 3,
+        "compact": true,
+        "steps": 1952,
+        "mismatches": 0,
+        "maxError": 0.0000133514404296875,
+        "meanError": 0.000001205954668264775,
+        "pass": false,
+        "first": {
+          "seed": 2000016,
+          "step": 708,
+          "error": 0.000011444091796875,
+          "action": 3,
+          "expected": 3
+        }
+      }
+    ]
+  }
+}

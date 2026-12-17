@@ -1,0 +1,1269 @@
+{
+  "id": "fa48b0dd5ed1bba4e504b69322aab7a1103f62e6fa5d1f1d14cddcb23ad4b58d",
+  "timestamp": "2026-12-15T06:44:51.907788+00:00",
+  "status": "preliminary",
+  "evaluationBackend": "ASCENT NumPy reference, CPU",
+  "ascentRevision": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+  "nativeTargetRevision": "fcbd0ab6135b6fb0a87cca4f652d09269583e6b0",
+  "reproduce": {
+    "argv": [
+      "python",
+      "python/train.py",
+      "--teacher",
+      "models/ascent.pico",
+      "--out",
+      "runs/replay",
+      "--hidden",
+      "12",
+      "--train",
+      "64",
+      "--eval",
+      "24",
+      "--epochs",
+      "8",
+      "--prune",
+      "0.1",
+      "--bits",
+      "4",
+      "--noise",
+      "0.05",
+      "--seed",
+      "42",
+      "--lr",
+      "0.005",
+      "--qat"
+    ],
+    "note": "Resolve --teacher by SHA-256 and use a fresh --out folder."
+  },
+  "dataset": "ASCENT GridWorld, 13x13 clean teacher trajectories, map bit flips only for student inputs",
+  "config": {
+    "hidden": 12,
+    "bits": 4,
+    "train": 64,
+    "eval": 24,
+    "seed": 42,
+    "lr": 0.005,
+    "noise": 0.05,
+    "prune": 0.1,
+    "qat": true,
+    "teacherSha256": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+    "trainStart": 10042,
+    "validationStart": 1500000,
+    "trainingSha256": "a4f616582cb1179da955ce750fef68c89a2c5816d0e504b96d284099817bc77c",
+    "validationLayoutsSha256": "ce6c1c018a34ad986717787f6480cd0364fae3753971d606a4aa99667223168c",
+    "python": "3.12.10",
+    "torch": "2.11.0+cpu",
+    "numpy": "2.4.3",
+    "trainerSha256": "9935625be7b513d0ac952ad7a89102bdf69ad3d6414833893c6bb58ec0ef1f17",
+    "ascentCode": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "env.py": "2a34fbe373154d9783747b69d6fbb0c2b6eb7cc1e36783a2282a51d7729b6c2d",
+      "pico.py": "c29fe78377a5b9352a10ea4484e2228c1b6da4847a672b1794cf1f2fd5619a79",
+      "policy.py": "af388364a6e106e7af0409371f000b41edccde5992a11c14fd7132665c71bd37"
+    },
+    "batch": 16
+  },
+  "epochs": 8,
+  "losses": [
+    2.702441090860588,
+    2.6178933732206353,
+    2.5281866881852406,
+    2.4081426578261698,
+    2.2100071111197885,
+    2.0824143466024605,
+    1.8343457247870787,
+    1.6612137340360014
+  ],
+  "protocol": "Paired GridWorld validation seeds, 5 resources in 60 steps. Rows are [collected,steps]. Replay resets each episode and uses the indicated control's observations.",
+  "limitations": "Single student seed. Validation layouts may have been used by upstream teachers. No locked test or deployment claim. Raw logits, no probability calibration.",
+  "models": {
+    "teacher": {
+      "bytes": 4888,
+      "sha256": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453"
+    },
+    "projected": {
+      "bytes": 10696,
+      "sha256": "f0aab4d7022fd80949fca6721ea4898b0c87340f52374266a93ccd31c9e9af7d"
+    },
+    "student-fp32": {
+      "bytes": 10696,
+      "sha256": "46461b60e7d40ee166c586cc900bfdc31531862073dd78a445fb8eb08384f2bb"
+    },
+    "pruned-fp32": {
+      "bytes": 10696,
+      "sha256": "39caf18b2129879cb0a457ac0837ea2f9bc7be343c77565b0a9e73efc01c87f2"
+    },
+    "student": {
+      "bytes": 2184,
+      "sha256": "b11b6566ff8e0bef7a0a4f57326bd1157531026b8a8ef4108e1a6a841b952743"
+    }
+  },
+  "studentUnderBytes": {
+    "1000000": true,
+    "128000": true,
+    "32000": true,
+    "10000": true,
+    "5000": true,
+    "1000": false
+  },
+  "studentTraceSha256": "072a5f5dd97ae107dbe2f2554cfbb39e852f77c1f1550a67399efdcd90f1a9f8",
+  "studentTrace": "student.ptrc, first four clean validation episodes or all if fewer",
+  "validationByNoise": {
+    "0.0": {
+      "teacher": {
+        "successes": 17,
+        "meanCollected": 4.625,
+        "collectedAndStepsBySeed": [
+          [
+            4,
+            60
+          ],
+          [
+            5,
+            48
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            5,
+            50
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            5,
+            31
+          ],
+          [
+            5,
+            50
+          ],
+          [
+            5,
+            35
+          ],
+          [
+            5,
+            25
+          ],
+          [
+            5,
+            40
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            5,
+            31
+          ],
+          [
+            5,
+            58
+          ],
+          [
+            5,
+            34
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            5,
+            43
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            5,
+            31
+          ],
+          [
+            5,
+            49
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            5,
+            44
+          ],
+          [
+            5,
+            31
+          ],
+          [
+            5,
+            40
+          ]
+        ]
+      },
+      "projected": {
+        "successes": 0,
+        "meanCollected": 1.9583333333333333,
+        "collectedAndStepsBySeed": [
+          [
+            2,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            0,
+            60
+          ]
+        ],
+        "replayOn_teacher": {
+          "steps": 1084,
+          "actionMismatches": 272,
+          "maxAbsLogitDifference": 8.671960830688477
+        },
+        "pairedVs_teacher": {
+          "wins": 0,
+          "losses": 17,
+          "ties": 7,
+          "successDifference": -0.7083333333333334
+        }
+      },
+      "student-fp32": {
+        "successes": 2,
+        "meanCollected": 2.75,
+        "collectedAndStepsBySeed": [
+          [
+            1,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            5,
+            32
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            5,
+            27
+          ],
+          [
+            3,
+            60
+          ]
+        ],
+        "replayOn_teacher": {
+          "steps": 1084,
+          "actionMismatches": 336,
+          "maxAbsLogitDifference": 11.781214714050293
+        },
+        "pairedVs_teacher": {
+          "wins": 1,
+          "losses": 16,
+          "ties": 7,
+          "successDifference": -0.625
+        }
+      },
+      "pruned-fp32": {
+        "successes": 2,
+        "meanCollected": 2.8333333333333335,
+        "collectedAndStepsBySeed": [
+          [
+            1,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            5,
+            45
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            5,
+            50
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ]
+        ],
+        "replayOn_teacher": {
+          "steps": 1084,
+          "actionMismatches": 322,
+          "maxAbsLogitDifference": 11.996757507324219
+        },
+        "pairedVs_teacher": {
+          "wins": 1,
+          "losses": 16,
+          "ties": 7,
+          "successDifference": -0.625
+        },
+        "replayOn_student-fp32": {
+          "steps": 1379,
+          "actionMismatches": 112,
+          "maxAbsLogitDifference": 0.48985016345977783
+        },
+        "pairedVs_student-fp32": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 22,
+          "successDifference": 0.0
+        }
+      },
+      "student": {
+        "successes": 2,
+        "meanCollected": 3.0,
+        "collectedAndStepsBySeed": [
+          [
+            3,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            5,
+            48
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            5,
+            22
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            3,
+            60
+          ]
+        ],
+        "replayOn_teacher": {
+          "steps": 1084,
+          "actionMismatches": 298,
+          "maxAbsLogitDifference": 11.553059577941895
+        },
+        "pairedVs_teacher": {
+          "wins": 0,
+          "losses": 15,
+          "ties": 9,
+          "successDifference": -0.625
+        },
+        "replayOn_student-fp32": {
+          "steps": 1379,
+          "actionMismatches": 451,
+          "maxAbsLogitDifference": 2.2982711791992188
+        },
+        "pairedVs_student-fp32": {
+          "wins": 2,
+          "losses": 2,
+          "ties": 20,
+          "successDifference": 0.0
+        }
+      }
+    },
+    "0.05": {
+      "teacher": {
+        "successes": 2,
+        "meanCollected": 3.0833333333333335,
+        "collectedAndStepsBySeed": [
+          [
+            1,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            5,
+            39
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            5,
+            54
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ]
+        ]
+      },
+      "projected": {
+        "successes": 2,
+        "meanCollected": 2.5416666666666665,
+        "collectedAndStepsBySeed": [
+          [
+            2,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            5,
+            20
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            5,
+            57
+          ],
+          [
+            1,
+            60
+          ]
+        ],
+        "replayOn_teacher": {
+          "steps": 1413,
+          "actionMismatches": 303,
+          "maxAbsLogitDifference": 9.029577255249023
+        },
+        "pairedVs_teacher": {
+          "wins": 2,
+          "losses": 2,
+          "ties": 20,
+          "successDifference": 0.0
+        }
+      },
+      "student-fp32": {
+        "successes": 5,
+        "meanCollected": 2.9166666666666665,
+        "collectedAndStepsBySeed": [
+          [
+            1,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            5,
+            54
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            5,
+            43
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            5,
+            31
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            5,
+            51
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            5,
+            43
+          ],
+          [
+            2,
+            60
+          ]
+        ],
+        "replayOn_teacher": {
+          "steps": 1413,
+          "actionMismatches": 475,
+          "maxAbsLogitDifference": 12.488898277282715
+        },
+        "pairedVs_teacher": {
+          "wins": 4,
+          "losses": 1,
+          "ties": 19,
+          "successDifference": 0.125
+        }
+      },
+      "pruned-fp32": {
+        "successes": 2,
+        "meanCollected": 2.7916666666666665,
+        "collectedAndStepsBySeed": [
+          [
+            1,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            5,
+            43
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            5,
+            26
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            2,
+            60
+          ]
+        ],
+        "replayOn_teacher": {
+          "steps": 1413,
+          "actionMismatches": 455,
+          "maxAbsLogitDifference": 12.469939231872559
+        },
+        "pairedVs_teacher": {
+          "wins": 2,
+          "losses": 2,
+          "ties": 20,
+          "successDifference": 0.0
+        },
+        "replayOn_student-fp32": {
+          "steps": 1362,
+          "actionMismatches": 66,
+          "maxAbsLogitDifference": 0.6736502647399902
+        },
+        "pairedVs_student-fp32": {
+          "wins": 0,
+          "losses": 3,
+          "ties": 21,
+          "successDifference": -0.125
+        }
+      },
+      "student": {
+        "successes": 4,
+        "meanCollected": 2.875,
+        "collectedAndStepsBySeed": [
+          [
+            2,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            0,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            5,
+            41
+          ],
+          [
+            5,
+            52
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            1,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            5,
+            43
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            5,
+            55
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            2,
+            60
+          ],
+          [
+            2,
+            60
+          ]
+        ],
+        "replayOn_teacher": {
+          "steps": 1413,
+          "actionMismatches": 409,
+          "maxAbsLogitDifference": 12.274084091186523
+        },
+        "pairedVs_teacher": {
+          "wins": 4,
+          "losses": 2,
+          "ties": 18,
+          "successDifference": 0.08333333333333333
+        },
+        "replayOn_student-fp32": {
+          "steps": 1362,
+          "actionMismatches": 237,
+          "maxAbsLogitDifference": 2.825770854949951
+        },
+        "pairedVs_student-fp32": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 21,
+          "successDifference": -0.041666666666666664
+        }
+      }
+    }
+  }
+}

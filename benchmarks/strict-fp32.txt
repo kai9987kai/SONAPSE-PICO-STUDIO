@@ -1,0 +1,8 @@
+mismatch at episode 9 step 41: logit 0 error 1.144e-05 exceeds 1.000e-05
+mode:           fp32
+episodes:       50
+steps:          1952
+action_parity:  1952/1952 (100.00%)
+max_logit_err:  1.335e-05 (tol 1.0e-05)
+mean_logit_err: 1.197e-06
+status:         FAIL

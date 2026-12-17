@@ -1,0 +1,10 @@
+* text=auto eol=lf
+native/upstream/** -text
+models/** -text
+fixtures/*.ptrc binary
+*.bin binary
+*.wasm binary
+*.pico binary
+
+dist/** -text
+src/memory/planner.js -text

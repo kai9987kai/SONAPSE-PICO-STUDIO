@@ -1,0 +1,4075 @@
+{
+  "id": "pico-offset-v1-seeds-40-47",
+  "date": "2026-12-15T06:44:48.569Z",
+  "status": "Preliminary",
+  "runtime": "fcbd0ab6135b6fb0a87cca4f652d09269583e6b0",
+  "node": "v24.13.1",
+  "wasm": "7850c9462fa60122525c52069cad181e08edf468fcc102b8ba3c5f99a56b59cd",
+  "source": "3c35c428f178883b41a6dffdd4d4f123183bf701ec8ca40618109cda9badeb4e",
+  "reproduction": "node tests/plasticity.test.mjs --measure",
+  "protocol": "Synthetic shifted argmax task. Each seed starts with zero offsets. Stream SHA-256 over concatenated little-endian float32 observations for before, training and after. See docs/PLASTICITY.md.",
+  "rows": [
+    {
+      "id": "pico1",
+      "sha": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+      "info": {
+        "backend": "baseline",
+        "runtime": "1.9.0",
+        "mode": 3,
+        "compact": true,
+        "sessions": 2,
+        "kind": "gru",
+        "input": 55,
+        "output": 4,
+        "hidden": 256,
+        "metadataBytes": 668,
+        "weightBytes": 0,
+        "stateBytes": 1024,
+        "checkpointBytes": 1096,
+        "scratchBytes": 1216,
+        "standardScratchBytes": 6160,
+        "compactScratchBytes": 1216,
+        "staticBytes": 3932,
+        "linearBytes": 655360
+      },
+      "frozen": 0.96484375,
+      "adaptive": 0.970703125,
+      "forgetting": 0.0078125,
+      "runs": [
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 40,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 0,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 1,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.984375,
+            "adaptive": 0.984375,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.984375,
+            "adaptive": 0.9765625,
+            "retention": 0.9921875
+          },
+          "forgetting": 0.0078125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "4d6e9c82f083715b424e90e15f96502ac52a363c0bce031ef705c74c06143416",
+            "seed": 40,
+            "seen": 128,
+            "offsets": [
+              0.019999999552965164,
+              0,
+              0,
+              -0.019999999552965164
+            ],
+            "crc32": "e5966431"
+          },
+          "checkpointBytes": 203,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "8ad049e2175b38a8c5a059762675f1440a82ce4375381ac04886fe88f6addb28"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 41,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 1,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 2,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.9609375,
+            "adaptive": 0.9609375,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9609375,
+            "adaptive": 0.96875,
+            "retention": 0.9921875
+          },
+          "forgetting": 0.0078125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "4d6e9c82f083715b424e90e15f96502ac52a363c0bce031ef705c74c06143416",
+            "seed": 41,
+            "seen": 128,
+            "offsets": [
+              0,
+              0.03999999910593033,
+              0,
+              -0.03999999910593033
+            ],
+            "crc32": "f05f9e51"
+          },
+          "checkpointBytes": 201,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "9c11dd81a900077625428bbda2c67ab0fc8b4f1f3e1fba10aed5e6810bcabfe2"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 42,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 2,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 3,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 15
+            }
+          ],
+          "before": {
+            "frozen": 0.9453125,
+            "adaptive": 0.9453125,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9453125,
+            "adaptive": 0.96875,
+            "retention": 0.9765625
+          },
+          "forgetting": 0.0234375,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "4d6e9c82f083715b424e90e15f96502ac52a363c0bce031ef705c74c06143416",
+            "seed": 42,
+            "seen": 128,
+            "offsets": [
+              -0.019999999552965164,
+              -0.019999999552965164,
+              0.05999999865889549,
+              -0.019999999552965164
+            ],
+            "crc32": "4016cb60"
+          },
+          "checkpointBytes": 242,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "86517e774e0a83bc5ce304c28bc75afa91318de6f71458a0792fb2f865890434"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 43,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 3,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 6,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.9296875,
+            "adaptive": 0.9296875,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9296875,
+            "adaptive": 0.9375,
+            "retention": 0.9921875
+          },
+          "forgetting": 0.0078125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "4d6e9c82f083715b424e90e15f96502ac52a363c0bce031ef705c74c06143416",
+            "seed": 43,
+            "seen": 128,
+            "offsets": [
+              -0.03999999910593033,
+              -0.05999999865889549,
+              -0.019999999552965164,
+              0.12000000476837158
+            ],
+            "crc32": "d315e6fa"
+          },
+          "checkpointBytes": 240,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "099d629ce17a48ffca36a8768eef2682484a0a3da96208633d974ec32d09c1c1"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 44,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 0,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 5,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.9765625,
+            "adaptive": 0.9765625,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9765625,
+            "adaptive": 0.984375,
+            "retention": 0.9921875
+          },
+          "forgetting": 0.0078125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "4d6e9c82f083715b424e90e15f96502ac52a363c0bce031ef705c74c06143416",
+            "seed": 44,
+            "seen": 128,
+            "offsets": [
+              0.10000000149011612,
+              -0.03999999910593033,
+              -0.019999999552965164,
+              -0.03999999910593033
+            ],
+            "crc32": "9aeea2b6"
+          },
+          "checkpointBytes": 240,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "99b86ca2cd8495b9ad48690105c1f34e977d2cd6105af01433f5f3f4f72eff1f"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 45,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 1,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 5,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.984375,
+            "adaptive": 0.984375,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.984375,
+            "adaptive": 0.984375,
+            "retention": 1
+          },
+          "forgetting": 0,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "4d6e9c82f083715b424e90e15f96502ac52a363c0bce031ef705c74c06143416",
+            "seed": 45,
+            "seen": 128,
+            "offsets": [
+              -0.03999999910593033,
+              0.10000000149011612,
+              -0.019999999552965164,
+              -0.03999999910593033
+            ],
+            "crc32": "c005f61b"
+          },
+          "checkpointBytes": 240,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "08ca293dd1dd290947940b9e45e3ad5d6a51108644214eeea4824ee44137966c"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 46,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 2,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 4,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.96875,
+            "adaptive": 0.96875,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.96875,
+            "adaptive": 0.96875,
+            "retention": 1
+          },
+          "forgetting": 0,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "4d6e9c82f083715b424e90e15f96502ac52a363c0bce031ef705c74c06143416",
+            "seed": 46,
+            "seen": 128,
+            "offsets": [
+              -0.05999999865889549,
+              -0.019999999552965164,
+              0.07999999821186066,
+              0
+            ],
+            "crc32": "ace1de26"
+          },
+          "checkpointBytes": 221,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "2b4bf8b044bf232a70a42c60c61622a6c13afcb5bccee88842e05d8f36309c43"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 47,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 3,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 4,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.96875,
+            "adaptive": 0.96875,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.96875,
+            "adaptive": 0.9765625,
+            "retention": 0.9921875
+          },
+          "forgetting": 0.0078125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "4d6e9c82f083715b424e90e15f96502ac52a363c0bce031ef705c74c06143416",
+            "seed": 47,
+            "seen": 128,
+            "offsets": [
+              -0.03999999910593033,
+              -0.03999999910593033,
+              0,
+              0.07999999821186066
+            ],
+            "crc32": "2718306e"
+          },
+          "checkpointBytes": 220,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "5f6822ce9f24c1c82f9c4b1b9e87741cc6e3969cce79d7f7f49ad16b2acd65ed"
+        }
+      ]
+    },
+    {
+      "id": "ascent",
+      "sha": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+      "info": {
+        "backend": "baseline",
+        "runtime": "1.9.0",
+        "mode": 3,
+        "compact": true,
+        "sessions": 2,
+        "kind": "gru",
+        "input": 55,
+        "output": 4,
+        "hidden": 28,
+        "metadataBytes": 668,
+        "weightBytes": 0,
+        "stateBytes": 112,
+        "checkpointBytes": 184,
+        "scratchBytes": 184,
+        "standardScratchBytes": 688,
+        "compactScratchBytes": 184,
+        "staticBytes": 1076,
+        "linearBytes": 524288
+      },
+      "frozen": 0.94921875,
+      "adaptive": 0.9541015625,
+      "forgetting": 0.0068359375,
+      "runs": [
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 40,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 0,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 10,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 15
+            }
+          ],
+          "before": {
+            "frozen": 0.9765625,
+            "adaptive": 0.9765625,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9765625,
+            "adaptive": 0.9765625,
+            "retention": 1
+          },
+          "forgetting": 0,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "017f0b98d6c5545edbe83cce38e007749de8bd4ab59c0de58e9ff773e5279531",
+            "seed": 40,
+            "seen": 128,
+            "offsets": [
+              0.19999998807907104,
+              -0.14000000059604645,
+              -0.03999999910593033,
+              -0.019999999552965164
+            ],
+            "crc32": "08386653"
+          },
+          "checkpointBytes": 240,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "8ad049e2175b38a8c5a059762675f1440a82ce4375381ac04886fe88f6addb28"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 41,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 1,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 5,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.9296875,
+            "adaptive": 0.9296875,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9296875,
+            "adaptive": 0.9375,
+            "retention": 0.9921875
+          },
+          "forgetting": 0.0078125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "017f0b98d6c5545edbe83cce38e007749de8bd4ab59c0de58e9ff773e5279531",
+            "seed": 41,
+            "seen": 128,
+            "offsets": [
+              -0.05999999865889549,
+              0.10000000149011612,
+              0,
+              -0.03999999910593033
+            ],
+            "crc32": "bab05223"
+          },
+          "checkpointBytes": 220,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "9c11dd81a900077625428bbda2c67ab0fc8b4f1f3e1fba10aed5e6810bcabfe2"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 42,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 2,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 7,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.953125,
+            "adaptive": 0.953125,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.953125,
+            "adaptive": 0.953125,
+            "retention": 1
+          },
+          "forgetting": 0,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "017f0b98d6c5545edbe83cce38e007749de8bd4ab59c0de58e9ff773e5279531",
+            "seed": 42,
+            "seen": 128,
+            "offsets": [
+              -0.03999999910593033,
+              -0.03999999910593033,
+              0.14000000059604645,
+              -0.05999999865889549
+            ],
+            "crc32": "27d6dd1e"
+          },
+          "checkpointBytes": 239,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "86517e774e0a83bc5ce304c28bc75afa91318de6f71458a0792fb2f865890434"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 43,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 3,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 6,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.9140625,
+            "adaptive": 0.9140625,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9140625,
+            "adaptive": 0.9296875,
+            "retention": 0.984375
+          },
+          "forgetting": 0.015625,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "017f0b98d6c5545edbe83cce38e007749de8bd4ab59c0de58e9ff773e5279531",
+            "seed": 43,
+            "seen": 128,
+            "offsets": [
+              -0.019999999552965164,
+              -0.05999999865889549,
+              -0.03999999910593033,
+              0.12000000476837158
+            ],
+            "crc32": "e8880e14"
+          },
+          "checkpointBytes": 240,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "099d629ce17a48ffca36a8768eef2682484a0a3da96208633d974ec32d09c1c1"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 44,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 0,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 4,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 15
+            }
+          ],
+          "before": {
+            "frozen": 0.953125,
+            "adaptive": 0.953125,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.953125,
+            "adaptive": 0.9609375,
+            "retention": 0.9765625
+          },
+          "forgetting": 0.0234375,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "017f0b98d6c5545edbe83cce38e007749de8bd4ab59c0de58e9ff773e5279531",
+            "seed": 44,
+            "seen": 128,
+            "offsets": [
+              0.07999999821186066,
+              -0.019999999552965164,
+              -0.03999999910593033,
+              -0.019999999552965164
+            ],
+            "crc32": "ec7da6bb"
+          },
+          "checkpointBytes": 241,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "99b86ca2cd8495b9ad48690105c1f34e977d2cd6105af01433f5f3f4f72eff1f"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 45,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 1,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 4,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.9609375,
+            "adaptive": 0.9609375,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9609375,
+            "adaptive": 0.9609375,
+            "retention": 1
+          },
+          "forgetting": 0,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "017f0b98d6c5545edbe83cce38e007749de8bd4ab59c0de58e9ff773e5279531",
+            "seed": 45,
+            "seen": 128,
+            "offsets": [
+              -0.019999999552965164,
+              0.07999999821186066,
+              -0.019999999552965164,
+              -0.03999999910593033
+            ],
+            "crc32": "2c4642df"
+          },
+          "checkpointBytes": 241,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "08ca293dd1dd290947940b9e45e3ad5d6a51108644214eeea4824ee44137966c"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 46,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 2,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 6,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 13
+            }
+          ],
+          "before": {
+            "frozen": 0.96875,
+            "adaptive": 0.96875,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.96875,
+            "adaptive": 0.9765625,
+            "retention": 0.9921875
+          },
+          "forgetting": 0.0078125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "017f0b98d6c5545edbe83cce38e007749de8bd4ab59c0de58e9ff773e5279531",
+            "seed": 46,
+            "seen": 128,
+            "offsets": [
+              -0.05999999865889549,
+              -0.03999999910593033,
+              0.12000000476837158,
+              -0.019999999552965164
+            ],
+            "crc32": "402bdd5b"
+          },
+          "checkpointBytes": 240,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "2b4bf8b044bf232a70a42c60c61622a6c13afcb5bccee88842e05d8f36309c43"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 47,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 3,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 7,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 15
+            }
+          ],
+          "before": {
+            "frozen": 0.9375,
+            "adaptive": 0.9375,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9375,
+            "adaptive": 0.9375,
+            "retention": 1
+          },
+          "forgetting": 0,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "017f0b98d6c5545edbe83cce38e007749de8bd4ab59c0de58e9ff773e5279531",
+            "seed": 47,
+            "seen": 128,
+            "offsets": [
+              -0.03999999910593033,
+              -0.07999999821186066,
+              -0.019999999552965164,
+              0.14000000059604645
+            ],
+            "crc32": "4641fdca"
+          },
+          "checkpointBytes": 240,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "5f6822ce9f24c1c82f9c4b1b9e87741cc6e3969cce79d7f7f49ad16b2acd65ed"
+        }
+      ]
+    },
+    {
+      "id": "micro",
+      "sha": "e79dbd86343cc5e2efac73a8bb7e086b62434f2cc26d453daaab3827cdcac01e",
+      "info": {
+        "backend": "baseline",
+        "runtime": "1.9.0",
+        "mode": 3,
+        "compact": true,
+        "sessions": 2,
+        "kind": "gru",
+        "input": 55,
+        "output": 4,
+        "hidden": 14,
+        "metadataBytes": 668,
+        "weightBytes": 0,
+        "stateBytes": 56,
+        "checkpointBytes": 128,
+        "scratchBytes": 80,
+        "standardScratchBytes": 352,
+        "compactScratchBytes": 80,
+        "staticBytes": 860,
+        "linearBytes": 589824
+      },
+      "frozen": 0.9365234375,
+      "adaptive": 0.94921875,
+      "forgetting": 0.0166015625,
+      "runs": [
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 40,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 0,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 14,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.9140625,
+            "adaptive": 0.9140625,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9140625,
+            "adaptive": 0.953125,
+            "retention": 0.9609375
+          },
+          "forgetting": 0.0390625,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "82f348befaf2981564d7b893f0cfc578f3a7c421ae3684959f34f5af631dae22",
+            "seed": 40,
+            "seen": 128,
+            "offsets": [
+              0.2800000011920929,
+              -0.1599999964237213,
+              -0.05999999865889549,
+              -0.05999999865889549
+            ],
+            "crc32": "efd5eaf4"
+          },
+          "checkpointBytes": 237,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "8ad049e2175b38a8c5a059762675f1440a82ce4375381ac04886fe88f6addb28"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 41,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 1,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 9,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.9453125,
+            "adaptive": 0.9453125,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9453125,
+            "adaptive": 0.9453125,
+            "retention": 1
+          },
+          "forgetting": 0,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "82f348befaf2981564d7b893f0cfc578f3a7c421ae3684959f34f5af631dae22",
+            "seed": 41,
+            "seen": 128,
+            "offsets": [
+              -0.07999999821186066,
+              0.17999999225139618,
+              -0.03999999910593033,
+              -0.05999999865889549
+            ],
+            "crc32": "d8af4c64"
+          },
+          "checkpointBytes": 239,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "9c11dd81a900077625428bbda2c67ab0fc8b4f1f3e1fba10aed5e6810bcabfe2"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 42,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 2,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 6,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.90625,
+            "adaptive": 0.90625,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.90625,
+            "adaptive": 0.90625,
+            "retention": 0.96875
+          },
+          "forgetting": 0.03125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "82f348befaf2981564d7b893f0cfc578f3a7c421ae3684959f34f5af631dae22",
+            "seed": 42,
+            "seen": 128,
+            "offsets": [
+              -0.07999999821186066,
+              -0.019999999552965164,
+              0.12000000476837158,
+              -0.019999999552965164
+            ],
+            "crc32": "5ef2e1d6"
+          },
+          "checkpointBytes": 241,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "86517e774e0a83bc5ce304c28bc75afa91318de6f71458a0792fb2f865890434"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 43,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 3,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 9,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 15
+            }
+          ],
+          "before": {
+            "frozen": 0.9765625,
+            "adaptive": 0.9765625,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9765625,
+            "adaptive": 0.984375,
+            "retention": 0.9921875
+          },
+          "forgetting": 0.0078125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "82f348befaf2981564d7b893f0cfc578f3a7c421ae3684959f34f5af631dae22",
+            "seed": 43,
+            "seen": 128,
+            "offsets": [
+              -0.10000000149011612,
+              -0.07999999821186066,
+              0,
+              0.17999999225139618
+            ],
+            "crc32": "fa00bd68"
+          },
+          "checkpointBytes": 220,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "099d629ce17a48ffca36a8768eef2682484a0a3da96208633d974ec32d09c1c1"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 44,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 0,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 12,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 12
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 12
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 15
+            }
+          ],
+          "before": {
+            "frozen": 0.921875,
+            "adaptive": 0.921875,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.921875,
+            "adaptive": 0.9453125,
+            "retention": 0.9765625
+          },
+          "forgetting": 0.0234375,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "82f348befaf2981564d7b893f0cfc578f3a7c421ae3684959f34f5af631dae22",
+            "seed": 44,
+            "seen": 128,
+            "offsets": [
+              0.2199999839067459,
+              -0.12000000476837158,
+              -0.07999999821186066,
+              -0.019999999552965164
+            ],
+            "crc32": "d358d302"
+          },
+          "checkpointBytes": 239,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "99b86ca2cd8495b9ad48690105c1f34e977d2cd6105af01433f5f3f4f72eff1f"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 45,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 1,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 8,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.921875,
+            "adaptive": 0.921875,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.921875,
+            "adaptive": 0.953125,
+            "retention": 0.96875
+          },
+          "forgetting": 0.03125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "82f348befaf2981564d7b893f0cfc578f3a7c421ae3684959f34f5af631dae22",
+            "seed": 45,
+            "seen": 128,
+            "offsets": [
+              -0.10000000149011612,
+              0.1599999964237213,
+              -0.019999999552965164,
+              -0.03999999910593033
+            ],
+            "crc32": "6512b400"
+          },
+          "checkpointBytes": 239,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "08ca293dd1dd290947940b9e45e3ad5d6a51108644214eeea4824ee44137966c"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 46,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 2,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 6,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 14
+            }
+          ],
+          "before": {
+            "frozen": 0.9609375,
+            "adaptive": 0.9609375,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9609375,
+            "adaptive": 0.9609375,
+            "retention": 1
+          },
+          "forgetting": 0,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "82f348befaf2981564d7b893f0cfc578f3a7c421ae3684959f34f5af631dae22",
+            "seed": 46,
+            "seen": 128,
+            "offsets": [
+              -0.05999999865889549,
+              -0.03999999910593033,
+              0.12000000476837158,
+              -0.019999999552965164
+            ],
+            "crc32": "740ffdb5"
+          },
+          "checkpointBytes": 240,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "2b4bf8b044bf232a70a42c60c61622a6c13afcb5bccee88842e05d8f36309c43"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 47,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 3,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 5,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 14
+            }
+          ],
+          "before": {
+            "frozen": 0.9453125,
+            "adaptive": 0.9453125,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9453125,
+            "adaptive": 0.9453125,
+            "retention": 1
+          },
+          "forgetting": 0,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "82f348befaf2981564d7b893f0cfc578f3a7c421ae3684959f34f5af631dae22",
+            "seed": 47,
+            "seen": 128,
+            "offsets": [
+              -0.03999999910593033,
+              -0.03999999910593033,
+              -0.019999999552965164,
+              0.10000000149011612
+            ],
+            "crc32": "e460d709"
+          },
+          "checkpointBytes": 240,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "5f6822ce9f24c1c82f9c4b1b9e87741cc6e3969cce79d7f7f49ad16b2acd65ed"
+        }
+      ]
+    },
+    {
+      "id": "connectome",
+      "sha": "6a422679f9ff9dba12ed80eb5308228eb7c56d9f898149c0ebb377e104fe4511",
+      "info": {
+        "backend": "baseline",
+        "runtime": "1.9.0",
+        "mode": 3,
+        "compact": true,
+        "sessions": 2,
+        "kind": "connectome",
+        "input": 13,
+        "output": 4,
+        "hidden": 28,
+        "metadataBytes": 1012,
+        "weightBytes": 0,
+        "stateBytes": 112,
+        "checkpointBytes": 184,
+        "scratchBytes": 248,
+        "standardScratchBytes": 464,
+        "compactScratchBytes": 248,
+        "staticBytes": 1484,
+        "linearBytes": 655360
+      },
+      "frozen": 0.3203125,
+      "adaptive": 0.9345703125,
+      "forgetting": 0.625,
+      "runs": [
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 40,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 0,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 28,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 8
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 8
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 11
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 15
+            }
+          ],
+          "before": {
+            "frozen": 0.390625,
+            "adaptive": 0.390625,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.390625,
+            "adaptive": 0.8828125,
+            "retention": 0.4765625
+          },
+          "forgetting": 0.5234375,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "a75f3d4b2f65a67c26371a50b85a544adaa6db74ae05c096dee0f7edbce11b3a",
+            "seed": 40,
+            "seen": 128,
+            "offsets": [
+              0.5600000619888306,
+              -0.3400000333786011,
+              -0.019999999552965164,
+              -0.19999998807907104
+            ],
+            "crc32": "9f64f3b5"
+          },
+          "checkpointBytes": 238,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "580dd55765148ef772c7bab1c3d85abe9c82b66ca8ce7e1f2ba81dfcd70009b2"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 41,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 1,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 33,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 12
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 8
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 8
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 12
+            }
+          ],
+          "before": {
+            "frozen": 0.4609375,
+            "adaptive": 0.4609375,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.4609375,
+            "adaptive": 0.9453125,
+            "retention": 0.515625
+          },
+          "forgetting": 0.484375,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "a75f3d4b2f65a67c26371a50b85a544adaa6db74ae05c096dee0f7edbce11b3a",
+            "seed": 41,
+            "seen": 128,
+            "offsets": [
+              -0.40000006556510925,
+              0.6599999666213989,
+              -0.019999999552965164,
+              -0.23999997973442078
+            ],
+            "crc32": "5a4f24d4"
+          },
+          "checkpointBytes": 239,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "c7b33573cebed4f0d50c288bf4ea116f4c96d808e35059ad10fefa54461041e9"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 42,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 2,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 46,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 3
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 5
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 7
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 11
+            }
+          ],
+          "before": {
+            "frozen": 0.0703125,
+            "adaptive": 0.0703125,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.0703125,
+            "adaptive": 0.9375,
+            "retention": 0.1328125
+          },
+          "forgetting": 0.8671875,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "a75f3d4b2f65a67c26371a50b85a544adaa6db74ae05c096dee0f7edbce11b3a",
+            "seed": 42,
+            "seen": 128,
+            "offsets": [
+              -0.36000004410743713,
+              -0.30000001192092896,
+              0.9199997186660767,
+              -0.25999999046325684
+            ],
+            "crc32": "477e1f2e"
+          },
+          "checkpointBytes": 238,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "620d109ff5cf65fe5163d3881343f595e8512f3383ae8e32bf29473844a8c310"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 43,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 3,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 48,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 6
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 7
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 6
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 11
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 7
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.2578125,
+            "adaptive": 0.2578125,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.2578125,
+            "adaptive": 0.9609375,
+            "retention": 0.28125
+          },
+          "forgetting": 0.71875,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "a75f3d4b2f65a67c26371a50b85a544adaa6db74ae05c096dee0f7edbce11b3a",
+            "seed": 43,
+            "seen": 128,
+            "offsets": [
+              -0.4200000762939453,
+              -0.44000008702278137,
+              -0.10000000149011612,
+              0.959999680519104
+            ],
+            "crc32": "4eb836a4"
+          },
+          "checkpointBytes": 236,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "cefd6b28d3a8a22a1bdc53c9a6db6e3d90cb9c6bcb11252f01d2107872badf43"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 44,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 0,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 31,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 4
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 11
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 12
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 12
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 14
+            }
+          ],
+          "before": {
+            "frozen": 0.34375,
+            "adaptive": 0.34375,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.34375,
+            "adaptive": 0.9375,
+            "retention": 0.3984375
+          },
+          "forgetting": 0.6015625,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "a75f3d4b2f65a67c26371a50b85a544adaa6db74ae05c096dee0f7edbce11b3a",
+            "seed": 44,
+            "seen": 128,
+            "offsets": [
+              0.6200000047683716,
+              -0.30000001192092896,
+              -0.03999999910593033,
+              -0.2800000011920929
+            ],
+            "crc32": "487829d7"
+          },
+          "checkpointBytes": 237,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "0d768aadb92204ec0aae50c51b1c77793732c3a20e34ab427f9a287d6e8feacc"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 45,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 1,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 35,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 5
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 10
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 11
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 10
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 12
+            }
+          ],
+          "before": {
+            "frozen": 0.6015625,
+            "adaptive": 0.6015625,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.6015625,
+            "adaptive": 0.9765625,
+            "retention": 0.6171875
+          },
+          "forgetting": 0.3828125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "a75f3d4b2f65a67c26371a50b85a544adaa6db74ae05c096dee0f7edbce11b3a",
+            "seed": 45,
+            "seen": 128,
+            "offsets": [
+              -0.2800000011920929,
+              0.6999999284744263,
+              -0.03999999910593033,
+              -0.3800000548362732
+            ],
+            "crc32": "42275026"
+          },
+          "checkpointBytes": 236,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "e4617a7576a3e4afc20f880dfe45fb491e7cc6eb60cd2f5711dd7355713f6b86"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 46,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 2,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 43,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 3
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 5
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 9
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 11
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 12
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.109375,
+            "adaptive": 0.109375,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.109375,
+            "adaptive": 0.890625,
+            "retention": 0.2109375
+          },
+          "forgetting": 0.7890625,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "a75f3d4b2f65a67c26371a50b85a544adaa6db74ae05c096dee0f7edbce11b3a",
+            "seed": 46,
+            "seen": 128,
+            "offsets": [
+              -0.320000022649765,
+              -0.3400000333786011,
+              0.8599997758865356,
+              -0.19999998807907104
+            ],
+            "crc32": "c07b0b13"
+          },
+          "checkpointBytes": 235,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "774c85ddabc236c2bc805e6f8e78ae7534b03678701038e09a34ee7b291dd687"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 47,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 3,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 47,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 9
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 8
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 12
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 6
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 12
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 9
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 11
+            }
+          ],
+          "before": {
+            "frozen": 0.328125,
+            "adaptive": 0.328125,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.328125,
+            "adaptive": 0.9453125,
+            "retention": 0.3671875
+          },
+          "forgetting": 0.6328125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "a75f3d4b2f65a67c26371a50b85a544adaa6db74ae05c096dee0f7edbce11b3a",
+            "seed": 47,
+            "seen": 128,
+            "offsets": [
+              -0.40000006556510925,
+              -0.3800000548362732,
+              -0.14000000059604645,
+              0.9199997186660767
+            ],
+            "crc32": "baf483ef"
+          },
+          "checkpointBytes": 237,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "2784697a4f6bc9b434273d10eea23e1abec6233d2b77162a4be84a5d20d505d0"
+        }
+      ]
+    },
+    {
+      "id": "bias",
+      "sha": "8574993b9333eba71bec2e277b34543861289be3fe97bafa0acd8af5907ca322",
+      "info": {
+        "backend": "baseline",
+        "runtime": "1.9.0",
+        "mode": 3,
+        "compact": true,
+        "sessions": 2,
+        "kind": "gru",
+        "input": 7,
+        "output": 4,
+        "hidden": 6,
+        "metadataBytes": 668,
+        "weightBytes": 0,
+        "stateBytes": 24,
+        "checkpointBytes": 96,
+        "scratchBytes": 48,
+        "standardScratchBytes": 160,
+        "compactScratchBytes": 48,
+        "staticBytes": 764,
+        "linearBytes": 458752
+      },
+      "frozen": 0.3671875,
+      "adaptive": 0.9169921875,
+      "forgetting": 0.5751953125,
+      "runs": [
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 40,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 0,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 50,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 7
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 7
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 5
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 9
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 9
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 14
+            }
+          ],
+          "before": {
+            "frozen": 0.2734375,
+            "adaptive": 0.2734375,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.2734375,
+            "adaptive": 0.9296875,
+            "retention": 0.28125
+          },
+          "forgetting": 0.71875,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "c152a1e920aa0e205c9853951ccd0147b745d7032a874347f49d44c5c3336695",
+            "seed": 40,
+            "seen": 128,
+            "offsets": [
+              0.959999680519104,
+              -0.5600000619888306,
+              -0.40000006556510925,
+              0
+            ],
+            "crc32": "bdc4493b"
+          },
+          "checkpointBytes": 217,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "66e655e19a61b73cd94ee65513cd88a16aa4b435f07ca0b83435b88249226c11"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 41,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 1,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 13,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 11
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 11
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.65625,
+            "adaptive": 0.65625,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.65625,
+            "adaptive": 0.9453125,
+            "retention": 0.7109375
+          },
+          "forgetting": 0.2890625,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "c152a1e920aa0e205c9853951ccd0147b745d7032a874347f49d44c5c3336695",
+            "seed": 41,
+            "seen": 128,
+            "offsets": [
+              0,
+              0.25999999046325684,
+              -0.25999999046325684,
+              0
+            ],
+            "crc32": "0db0a8af"
+          },
+          "checkpointBytes": 201,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "3f4f9b998d19b7dd552f1beeba5e0fde8dcc03c6b79d47bcff81a69407a2c1c3"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 42,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 2,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 26,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 9
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 8
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 14
+            }
+          ],
+          "before": {
+            "frozen": 0.296875,
+            "adaptive": 0.296875,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.296875,
+            "adaptive": 0.921875,
+            "retention": 0.375
+          },
+          "forgetting": 0.625,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "c152a1e920aa0e205c9853951ccd0147b745d7032a874347f49d44c5c3336695",
+            "seed": 42,
+            "seen": 128,
+            "offsets": [
+              0,
+              -0.5200001001358032,
+              0.5200001001358032,
+              0
+            ],
+            "crc32": "40b3cbf0"
+          },
+          "checkpointBytes": 199,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "2d0bbebca901d56acd9937cec0c8a68909adc501916c75033d39dc1d24591201"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 43,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 3,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 52,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 8
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 2
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 6
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 5
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 11
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 12
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.1328125,
+            "adaptive": 0.1328125,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.1328125,
+            "adaptive": 0.890625,
+            "retention": 0.2421875
+          },
+          "forgetting": 0.7578125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "c152a1e920aa0e205c9853951ccd0147b745d7032a874347f49d44c5c3336695",
+            "seed": 43,
+            "seen": 128,
+            "offsets": [
+              0,
+              -0.5400000810623169,
+              -0.4200000762939453,
+              0.959999680519104
+            ],
+            "crc32": "448b21d0"
+          },
+          "checkpointBytes": 216,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "c4b913f91093abb459fb63fd767ffbf3b67adbeb20f6f43af5ddf70136165535"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 44,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 0,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 55,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 5
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 5
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 4
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 7
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 9
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 15
+            }
+          ],
+          "before": {
+            "frozen": 0.3671875,
+            "adaptive": 0.3671875,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.3671875,
+            "adaptive": 0.875,
+            "retention": 0.4453125
+          },
+          "forgetting": 0.5546875,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "c152a1e920aa0e205c9853951ccd0147b745d7032a874347f49d44c5c3336695",
+            "seed": 44,
+            "seen": 128,
+            "offsets": [
+              0.959999680519104,
+              -0.5200001001358032,
+              -0.44000008702278137,
+              0
+            ],
+            "crc32": "ac2f9658"
+          },
+          "checkpointBytes": 217,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "810ed94ca91059cf1e96361b9da768a511d30cd6ea13b4c8aed49db7db69a8be"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 45,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 1,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 16,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 5
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 15
+            }
+          ],
+          "before": {
+            "frozen": 0.703125,
+            "adaptive": 0.703125,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.703125,
+            "adaptive": 0.96875,
+            "retention": 0.734375
+          },
+          "forgetting": 0.265625,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "c152a1e920aa0e205c9853951ccd0147b745d7032a874347f49d44c5c3336695",
+            "seed": 45,
+            "seen": 128,
+            "offsets": [
+              0,
+              0.320000022649765,
+              -0.320000022649765,
+              0
+            ],
+            "crc32": "543a1567"
+          },
+          "checkpointBytes": 197,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "ca324d72889262d873034ad8b58996c4d0ee0bb56bc40b3c2c0cc5d1d38fce56"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 46,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 2,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 25,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 8
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 12
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 13
+            }
+          ],
+          "before": {
+            "frozen": 0.3671875,
+            "adaptive": 0.3671875,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.3671875,
+            "adaptive": 0.8984375,
+            "retention": 0.46875
+          },
+          "forgetting": 0.53125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "c152a1e920aa0e205c9853951ccd0147b745d7032a874347f49d44c5c3336695",
+            "seed": 46,
+            "seen": 128,
+            "offsets": [
+              0,
+              -0.5000001192092896,
+              0.5000001192092896,
+              0
+            ],
+            "crc32": "6401535c"
+          },
+          "checkpointBytes": 199,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "201c50ab1f0458e84ab4046b839ddc27aa646d28d7dc633e04832c3daf1815b7"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 47,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 3,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 51,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 1
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 1
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 4
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 15
+            }
+          ],
+          "before": {
+            "frozen": 0.140625,
+            "adaptive": 0.140625,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.140625,
+            "adaptive": 0.90625,
+            "retention": 0.140625
+          },
+          "forgetting": 0.859375,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "c152a1e920aa0e205c9853951ccd0147b745d7032a874347f49d44c5c3336695",
+            "seed": 47,
+            "seen": 128,
+            "offsets": [
+              0,
+              -0.5800000429153442,
+              -0.40000006556510925,
+              0.9799996614456177
+            ],
+            "crc32": "cfe86ef8"
+          },
+          "checkpointBytes": 218,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "da450e4f65de94f7f2bddf61e77ad96e5ea335e365c50382061e84e24d952d68"
+        }
+      ]
+    },
+    {
+      "id": "aion",
+      "sha": "b10bd8a89a94d07456244f1acea788bb8249721b20c14a0e5779c7c3961d0f83",
+      "info": {
+        "backend": "baseline",
+        "runtime": "1.9.0",
+        "mode": 3,
+        "compact": true,
+        "sessions": 2,
+        "kind": "gru",
+        "input": 55,
+        "output": 4,
+        "hidden": 28,
+        "metadataBytes": 668,
+        "weightBytes": 0,
+        "stateBytes": 112,
+        "checkpointBytes": 184,
+        "scratchBytes": 184,
+        "standardScratchBytes": 688,
+        "compactScratchBytes": 184,
+        "staticBytes": 1076,
+        "linearBytes": 524288
+      },
+      "frozen": 0.94921875,
+      "adaptive": 0.9541015625,
+      "forgetting": 0.0068359375,
+      "runs": [
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 40,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 0,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 10,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 15
+            }
+          ],
+          "before": {
+            "frozen": 0.9765625,
+            "adaptive": 0.9765625,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9765625,
+            "adaptive": 0.9765625,
+            "retention": 1
+          },
+          "forgetting": 0,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "90b757fbc907b5fc915780dead937dfcc0afb02abe99a9ea2a2851e10d39f688",
+            "seed": 40,
+            "seen": 128,
+            "offsets": [
+              0.19999998807907104,
+              -0.14000000059604645,
+              -0.03999999910593033,
+              -0.019999999552965164
+            ],
+            "crc32": "d4103224"
+          },
+          "checkpointBytes": 240,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "8ad049e2175b38a8c5a059762675f1440a82ce4375381ac04886fe88f6addb28"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 41,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 1,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 5,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.9296875,
+            "adaptive": 0.9296875,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9296875,
+            "adaptive": 0.9375,
+            "retention": 0.9921875
+          },
+          "forgetting": 0.0078125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "90b757fbc907b5fc915780dead937dfcc0afb02abe99a9ea2a2851e10d39f688",
+            "seed": 41,
+            "seen": 128,
+            "offsets": [
+              -0.05999999865889549,
+              0.10000000149011612,
+              0,
+              -0.03999999910593033
+            ],
+            "crc32": "230af6a4"
+          },
+          "checkpointBytes": 220,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "9c11dd81a900077625428bbda2c67ab0fc8b4f1f3e1fba10aed5e6810bcabfe2"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 42,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 2,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 7,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 13
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.953125,
+            "adaptive": 0.953125,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.953125,
+            "adaptive": 0.953125,
+            "retention": 1
+          },
+          "forgetting": 0,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "90b757fbc907b5fc915780dead937dfcc0afb02abe99a9ea2a2851e10d39f688",
+            "seed": 42,
+            "seen": 128,
+            "offsets": [
+              -0.03999999910593033,
+              -0.03999999910593033,
+              0.14000000059604645,
+              -0.05999999865889549
+            ],
+            "crc32": "d98f6530"
+          },
+          "checkpointBytes": 239,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "86517e774e0a83bc5ce304c28bc75afa91318de6f71458a0792fb2f865890434"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 43,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 3,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 6,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.9140625,
+            "adaptive": 0.9140625,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9140625,
+            "adaptive": 0.9296875,
+            "retention": 0.984375
+          },
+          "forgetting": 0.015625,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "90b757fbc907b5fc915780dead937dfcc0afb02abe99a9ea2a2851e10d39f688",
+            "seed": 43,
+            "seen": 128,
+            "offsets": [
+              -0.019999999552965164,
+              -0.05999999865889549,
+              -0.03999999910593033,
+              0.12000000476837158
+            ],
+            "crc32": "34a05a63"
+          },
+          "checkpointBytes": 240,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "099d629ce17a48ffca36a8768eef2682484a0a3da96208633d974ec32d09c1c1"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 44,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 0,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 4,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 15
+            }
+          ],
+          "before": {
+            "frozen": 0.953125,
+            "adaptive": 0.953125,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.953125,
+            "adaptive": 0.9609375,
+            "retention": 0.9765625
+          },
+          "forgetting": 0.0234375,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "90b757fbc907b5fc915780dead937dfcc0afb02abe99a9ea2a2851e10d39f688",
+            "seed": 44,
+            "seen": 128,
+            "offsets": [
+              0.07999999821186066,
+              -0.019999999552965164,
+              -0.03999999910593033,
+              -0.019999999552965164
+            ],
+            "crc32": "22c06a70"
+          },
+          "checkpointBytes": 241,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "99b86ca2cd8495b9ad48690105c1f34e977d2cd6105af01433f5f3f4f72eff1f"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 45,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 1,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 4,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 16
+            }
+          ],
+          "before": {
+            "frozen": 0.9609375,
+            "adaptive": 0.9609375,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9609375,
+            "adaptive": 0.9609375,
+            "retention": 1
+          },
+          "forgetting": 0,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "90b757fbc907b5fc915780dead937dfcc0afb02abe99a9ea2a2851e10d39f688",
+            "seed": 45,
+            "seen": 128,
+            "offsets": [
+              -0.019999999552965164,
+              0.07999999821186066,
+              -0.019999999552965164,
+              -0.03999999910593033
+            ],
+            "crc32": "e2fb8e14"
+          },
+          "checkpointBytes": 241,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "08ca293dd1dd290947940b9e45e3ad5d6a51108644214eeea4824ee44137966c"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 46,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 2,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 6,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 13
+            }
+          ],
+          "before": {
+            "frozen": 0.96875,
+            "adaptive": 0.96875,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.96875,
+            "adaptive": 0.9765625,
+            "retention": 0.9921875
+          },
+          "forgetting": 0.0078125,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "90b757fbc907b5fc915780dead937dfcc0afb02abe99a9ea2a2851e10d39f688",
+            "seed": 46,
+            "seen": 128,
+            "offsets": [
+              -0.05999999865889549,
+              -0.03999999910593033,
+              0.12000000476837158,
+              -0.019999999552965164
+            ],
+            "crc32": "9c03892c"
+          },
+          "checkpointBytes": 240,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "2b4bf8b044bf232a70a42c60c61622a6c13afcb5bccee88842e05d8f36309c43"
+        },
+        {
+          "protocol": "pico-offset-v1",
+          "seed": 47,
+          "steps": 128,
+          "rate": 0.02,
+          "clip": 0.1,
+          "target": 3,
+          "shift": 1.5,
+          "heldOut": 128,
+          "updates": 7,
+          "curve": [
+            {
+              "seen": 16,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 32,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 48,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 64,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 80,
+              "count": 16,
+              "correct": 16
+            },
+            {
+              "seen": 96,
+              "count": 16,
+              "correct": 15
+            },
+            {
+              "seen": 112,
+              "count": 16,
+              "correct": 14
+            },
+            {
+              "seen": 128,
+              "count": 16,
+              "correct": 15
+            }
+          ],
+          "before": {
+            "frozen": 0.9375,
+            "adaptive": 0.9375,
+            "retention": 1
+          },
+          "after": {
+            "frozen": 0.9375,
+            "adaptive": 0.9375,
+            "retention": 1
+          },
+          "forgetting": 0,
+          "memoryBytes": 16,
+          "checkpoint": {
+            "protocol": "pico-offset-v1",
+            "model": "90b757fbc907b5fc915780dead937dfcc0afb02abe99a9ea2a2851e10d39f688",
+            "seed": 47,
+            "seen": 128,
+            "offsets": [
+              -0.03999999910593033,
+              -0.07999999821186066,
+              -0.019999999552965164,
+              0.14000000059604645
+            ],
+            "crc32": "9a69a9bd"
+          },
+          "checkpointBytes": 240,
+          "limitations": "Synthetic +1.5 logit target shift. Accuracy measures agreement with an artificial teacher. Original-task retention measures agreement with the frozen controller. No environment rewards or biological claims.",
+          "streamSha256": "5f6822ce9f24c1c82f9c4b1b9e87741cc6e3969cce79d7f7f49ad16b2acd65ed"
+        }
+      ]
+    }
+  ]
+}

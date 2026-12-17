@@ -1,0 +1,334 @@
+{
+  "id": "6ca22c6378c5e566d4fc3db9462ef05fef4b693caa8de997aebb9e2ba5633f5c",
+  "runtime": "fcbd0ab6135b6fb0a87cca4f652d09269583e6b0",
+  "model": "8fe8ef1b3cfcf80d04968022a229dbf09120e75b671bde927271cbd428a49054",
+  "trace": "6cf46f035b89dab8de833c65b54936ed6ba7a1a140b0eb806e53a3f875b9b418",
+  "tolerance": 0.00001,
+  "binaries": {
+    "native/build/pico_cli.exe": "8d1b6c5d772a72a6c17e258aa4d5bd723f4b2899282d3100fcd3c744cfb6188b",
+    "wasm/pico.wasm": "7850c9462fa60122525c52069cad181e08edf468fcc102b8ba3c5f99a56b59cd",
+    "wasm/pico-simd.wasm": "560cb03642b09f7bf1158e90c0eb91eb815c9e6daaa12db16d4b633cdeddd917"
+  },
+  "rows": [
+    {
+      "mode": 0,
+      "compact": false,
+      "native": {
+        "model_sha256": "1439509ffeced290f33fda6dcefc98132a8a89102fa6afc86bd3437c5f29d6d3",
+        "mode": "fp32",
+        "workspace": "standard",
+        "episodes": 4,
+        "steps": 240,
+        "action_matches": 240,
+        "failed_steps": 0,
+        "failed_logits": 0,
+        "tolerance": 0.00001,
+        "max_logit_err": 8.344650268554688e-7,
+        "mean_logit_err": 1.4908922215302786e-7,
+        "worst_logit": {
+          "episode": 2,
+          "step": 37,
+          "index": 2
+        },
+        "status": "PASS"
+      },
+      "baseline": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.6735866665840148e-7,
+        "pass": true,
+        "first": null
+      },
+      "simd": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.6735866665840148e-7,
+        "pass": true,
+        "first": null
+      },
+      "pass": true
+    },
+    {
+      "mode": 0,
+      "compact": true,
+      "native": {
+        "model_sha256": "1439509ffeced290f33fda6dcefc98132a8a89102fa6afc86bd3437c5f29d6d3",
+        "mode": "fp32",
+        "workspace": "compact",
+        "episodes": 4,
+        "steps": 240,
+        "action_matches": 240,
+        "failed_steps": 0,
+        "failed_logits": 0,
+        "tolerance": 0.00001,
+        "max_logit_err": 8.344650268554688e-7,
+        "mean_logit_err": 1.4908922215302786e-7,
+        "worst_logit": {
+          "episode": 2,
+          "step": 37,
+          "index": 2
+        },
+        "status": "PASS"
+      },
+      "baseline": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.6735866665840148e-7,
+        "pass": true,
+        "first": null
+      },
+      "simd": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.6735866665840148e-7,
+        "pass": true,
+        "first": null
+      },
+      "pass": true
+    },
+    {
+      "mode": 1,
+      "compact": false,
+      "native": {
+        "model_sha256": "1439509ffeced290f33fda6dcefc98132a8a89102fa6afc86bd3437c5f29d6d3",
+        "mode": "packed",
+        "workspace": "standard",
+        "episodes": 4,
+        "steps": 240,
+        "action_matches": 240,
+        "failed_steps": 0,
+        "failed_logits": 0,
+        "tolerance": 0.00001,
+        "max_logit_err": 9.5367431640625e-7,
+        "mean_logit_err": 1.7391090902189415e-7,
+        "worst_logit": {
+          "episode": 4,
+          "step": 15,
+          "index": 2
+        },
+        "status": "PASS"
+      },
+      "baseline": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.7336569726467133e-7,
+        "pass": true,
+        "first": null
+      },
+      "simd": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.7336569726467133e-7,
+        "pass": true,
+        "first": null
+      },
+      "pass": true
+    },
+    {
+      "mode": 1,
+      "compact": true,
+      "native": {
+        "model_sha256": "1439509ffeced290f33fda6dcefc98132a8a89102fa6afc86bd3437c5f29d6d3",
+        "mode": "packed",
+        "workspace": "compact",
+        "episodes": 4,
+        "steps": 240,
+        "action_matches": 240,
+        "failed_steps": 0,
+        "failed_logits": 0,
+        "tolerance": 0.00001,
+        "max_logit_err": 9.5367431640625e-7,
+        "mean_logit_err": 1.7391090902189415e-7,
+        "worst_logit": {
+          "episode": 4,
+          "step": 15,
+          "index": 2
+        },
+        "status": "PASS"
+      },
+      "baseline": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.7336569726467133e-7,
+        "pass": true,
+        "first": null
+      },
+      "simd": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.7336569726467133e-7,
+        "pass": true,
+        "first": null
+      },
+      "pass": true
+    },
+    {
+      "mode": 2,
+      "compact": false,
+      "native": {
+        "model_sha256": "1439509ffeced290f33fda6dcefc98132a8a89102fa6afc86bd3437c5f29d6d3",
+        "mode": "mmap_stream",
+        "workspace": "standard",
+        "episodes": 4,
+        "steps": 240,
+        "action_matches": 240,
+        "failed_steps": 0,
+        "failed_logits": 0,
+        "tolerance": 0.00001,
+        "max_logit_err": 9.5367431640625e-7,
+        "mean_logit_err": 1.7391090902189415e-7,
+        "worst_logit": {
+          "episode": 4,
+          "step": 15,
+          "index": 2
+        },
+        "status": "PASS"
+      },
+      "baseline": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.7336569726467133e-7,
+        "pass": true,
+        "first": null
+      },
+      "simd": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.7336569726467133e-7,
+        "pass": true,
+        "first": null
+      },
+      "pass": true
+    },
+    {
+      "mode": 2,
+      "compact": true,
+      "native": {
+        "model_sha256": "1439509ffeced290f33fda6dcefc98132a8a89102fa6afc86bd3437c5f29d6d3",
+        "mode": "mmap_stream",
+        "workspace": "compact",
+        "episodes": 4,
+        "steps": 240,
+        "action_matches": 240,
+        "failed_steps": 0,
+        "failed_logits": 0,
+        "tolerance": 0.00001,
+        "max_logit_err": 9.5367431640625e-7,
+        "mean_logit_err": 1.7391090902189415e-7,
+        "worst_logit": {
+          "episode": 4,
+          "step": 15,
+          "index": 2
+        },
+        "status": "PASS"
+      },
+      "baseline": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.7336569726467133e-7,
+        "pass": true,
+        "first": null
+      },
+      "simd": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.7336569726467133e-7,
+        "pass": true,
+        "first": null
+      },
+      "pass": true
+    },
+    {
+      "mode": 3,
+      "compact": false,
+      "native": {
+        "model_sha256": "1439509ffeced290f33fda6dcefc98132a8a89102fa6afc86bd3437c5f29d6d3",
+        "mode": "rom",
+        "workspace": "standard",
+        "episodes": 4,
+        "steps": 240,
+        "action_matches": 240,
+        "failed_steps": 0,
+        "failed_logits": 0,
+        "tolerance": 0.00001,
+        "max_logit_err": 9.5367431640625e-7,
+        "mean_logit_err": 1.7391090902189415e-7,
+        "worst_logit": {
+          "episode": 4,
+          "step": 15,
+          "index": 2
+        },
+        "status": "PASS"
+      },
+      "baseline": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.7336569726467133e-7,
+        "pass": true,
+        "first": null
+      },
+      "simd": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.7336569726467133e-7,
+        "pass": true,
+        "first": null
+      },
+      "pass": true
+    },
+    {
+      "mode": 3,
+      "compact": true,
+      "native": {
+        "model_sha256": "1439509ffeced290f33fda6dcefc98132a8a89102fa6afc86bd3437c5f29d6d3",
+        "mode": "rom",
+        "workspace": "compact",
+        "episodes": 4,
+        "steps": 240,
+        "action_matches": 240,
+        "failed_steps": 0,
+        "failed_logits": 0,
+        "tolerance": 0.00001,
+        "max_logit_err": 9.5367431640625e-7,
+        "mean_logit_err": 1.7391090902189415e-7,
+        "worst_logit": {
+          "episode": 4,
+          "step": 15,
+          "index": 2
+        },
+        "status": "PASS"
+      },
+      "baseline": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.7336569726467133e-7,
+        "pass": true,
+        "first": null
+      },
+      "simd": {
+        "steps": 240,
+        "mismatches": 0,
+        "maxError": 9.5367431640625e-7,
+        "meanError": 1.7336569726467133e-7,
+        "pass": true,
+        "first": null
+      },
+      "pass": true
+    }
+  ]
+}

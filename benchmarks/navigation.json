@@ -1,0 +1,3467 @@
+{
+  "id": "3d408618-ce33-4b2e-a5c9-0a81e5fafbbc",
+  "timestamp": "2026-12-16T19:57:10.803Z",
+  "status": "Preliminary",
+  "environment": {
+    "node": "v24.13.1",
+    "os": "win32",
+    "release": "10.0.28120",
+    "arch": "arm64",
+    "cpu": "Snapdragon X Plus (8-core) @ 3.30 GHz"
+  },
+  "runtime": {
+    "commit": "fcbd0ab6135b6fb0a87cca4f652d09269583e6b0",
+    "wasmSHA256": "7850c9462fa60122525c52069cad181e08edf468fcc102b8ba3c5f99a56b59cd",
+    "engineSHA256": "c88e8e8ef4ab9ed588a2376de3586bd7ac18a11096e29166bb585701c09600c4"
+  },
+  "reproduce": "node scripts/arena.mjs",
+  "dataset": {
+    "id": "PICO-grid-validation-v1",
+    "size": 13,
+    "food": 5,
+    "wall": 0.18,
+    "limit": 60,
+    "motion": "grid",
+    "task": "solo",
+    "seed": 1500000,
+    "episodes": 64,
+    "noise": 0.05,
+    "adapterSHA256": "b814df031352e74ebcb0b13d758ec6310675bd2a3400db5e5693e7a0274bf309",
+    "pcgSHA256": "93e1f0751c3e4d4b87b8bc6fd9b414f3d3772c52428f7ff4ec51003b72b8afb6"
+  },
+  "datasetRecipeSHA256": "c22cb9153a968e4dbe537d02c8f19793d7b3465e87883daf30a593b73635d814",
+  "protocol": "Paired closed-loop seeds, clean baseline vs independent 5% bit flips on each of 50 sensors. Each episode starts from zero state. Raw actions per arm below.",
+  "population": {
+    "size": 41,
+    "seed": 1500000,
+    "food": 64,
+    "limit": 32,
+    "task": "team",
+    "noise": 0,
+    "warmups": 1,
+    "repeats": 5
+  },
+  "limitations": "Synthetic validation layouts, single checkpoint per policy, no confidence bounds on generalization. Team timings include sensing, inference and physics on one worker thread, excluding layout creation, rendering and messaging. Overlapping agents allowed. Timing varies by host load.",
+  "runs": [
+    {
+      "id": "pico1",
+      "sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+      "info": {
+        "backend": "baseline",
+        "runtime": "1.9.0",
+        "mode": 0,
+        "compact": true,
+        "sessions": 32,
+        "kind": "gru",
+        "input": 55,
+        "output": 4,
+        "hidden": 256,
+        "metadataBytes": 668,
+        "weightBytes": 965648,
+        "stateBytes": 1024,
+        "checkpointBytes": 1096,
+        "scratchBytes": 1216,
+        "standardScratchBytes": 6160,
+        "compactScratchBytes": 1216,
+        "staticBytes": null,
+        "linearBytes": 2097152
+      },
+      "result": {
+        "episodes": 64,
+        "pairs": [
+          {
+            "seed": 1500000,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "112022000000002202231111100003333033111111111331222022202221"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "012110330110322020122222201000110003001112200333031111002102"
+            }
+          },
+          {
+            "seed": 1500001,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 24,
+              "actions": "120330033100000221211122"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 33,
+              "actions": "110210033003013102000021121211012"
+            }
+          },
+          {
+            "seed": 1500002,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 54,
+              "actions": "200321122211111222200300000033333133301320122111311112"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "331220102003301122112230133310221302221210011021110220001110"
+            }
+          },
+          {
+            "seed": 1500003,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "122112220033333131111111222233303331000000001111111100000000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "120130211021102112033120100011002210331021312002132333213102"
+            }
+          },
+          {
+            "seed": 1500004,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "313111223331100002222220020022113111122111333333002020033330"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "030011201131013111220202133301221002020030121020201113011012"
+            }
+          },
+          {
+            "seed": 1500005,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 31,
+              "actions": "1111211111333313300000033310002"
+            },
+            "modified": {
+              "success": false,
+              "collected": 0,
+              "steps": 60,
+              "actions": "101311321110033311122022203121000313120000133010103011113110"
+            }
+          },
+          {
+            "seed": 1500006,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "020003002212201222002111331121032103210321032103210321032103"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "200333002122011111020122111332201000103011330031230210033222"
+            }
+          },
+          {
+            "seed": 1500007,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "112133033000333311112222222200000000033333113113311111212000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "112233333030001322020011132203113111322200133010000202133322"
+            }
+          },
+          {
+            "seed": 1500008,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 25,
+              "actions": "0233310031331330000202200"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "001331120010303202112300111022113030113202011200013200213331"
+            }
+          },
+          {
+            "seed": 1500009,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 40,
+              "actions": "1122220003030300200231122220222011111112"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "000201211133110010102011123100210002231221033311120101202012"
+            }
+          },
+          {
+            "seed": 1500010,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 42,
+              "actions": "020000022221112100021313311113130333221133"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "002013120231222003222100022030112333111111200133033110202001"
+            }
+          },
+          {
+            "seed": 1500011,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 47,
+              "actions": "11113003000331121211111222102221200000330000122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "110133112200222103110011311100002101310021333003312221012000"
+            }
+          },
+          {
+            "seed": 1500012,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 50,
+              "actions": "11133133300200300302000231122221111111022000220002"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "031102202031220002031112310330211001200033231033301212211003"
+            }
+          },
+          {
+            "seed": 1500013,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 32,
+              "actions": "30030033301113130003000320020121"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "021301200003020303113313013220202011000111310220311120101322"
+            }
+          },
+          {
+            "seed": 1500014,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 42,
+              "actions": "111122000200022011131110000200033333310333"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "322000031132121131010330002133121100331121221103112022100301"
+            }
+          },
+          {
+            "seed": 1500015,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 24,
+              "actions": "002121121111331330003003"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "002131303130012221220003130110012232101121033202211303200113"
+            }
+          },
+          {
+            "seed": 1500016,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 51,
+              "actions": "122111131112133000000001111111221020221210002220000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "112201100032120331111212300311210010132003221101000201113011"
+            }
+          },
+          {
+            "seed": 1500017,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 56,
+              "actions": "00000333111113310303000322003331022211311113111212222222"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "121303211131302102010123130210231302133303120310030100112103"
+            }
+          },
+          {
+            "seed": 1500018,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 31,
+              "actions": "0002033002211131112113313333000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "230000321201130122333110101211001023300112211001032323321010"
+            }
+          },
+          {
+            "seed": 1500019,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 27,
+              "actions": "112000213333011111111223333"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "022133330013132210010011001312211131112121220133222002130200"
+            }
+          },
+          {
+            "seed": 1500020,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 34,
+              "actions": "2201113300112111111220000000020222"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "110011002210013310102021220221331122113330022211211123332112"
+            }
+          },
+          {
+            "seed": 1500021,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 30,
+              "actions": "033000002201313311033311132022"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "031300132202113300013010101321302110030122003002033000220103"
+            }
+          },
+          {
+            "seed": 1500022,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 31,
+              "actions": "1231003311100003030000222110221"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "120333111031030010001202030000321113301000221033111102232011"
+            }
+          },
+          {
+            "seed": 1500023,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 50,
+              "actions": "33333300200221220132013303000022021333033311111133"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "302101010313333302020220103002121132102021010313101020100133"
+            }
+          },
+          {
+            "seed": 1500024,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 34,
+              "actions": "0020022111111133130000000022212202"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "002010010112201222001031330212202102210013123010231031333030"
+            }
+          },
+          {
+            "seed": 1500025,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "023333111311111022122103303333303200300001111222222200002033"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "001232301133012101213013330330202222202311110133033311322121"
+            }
+          },
+          {
+            "seed": 1500026,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "003303332221111112022000201113133300003033313311111112122222"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "003310022103130331221012310010103010333132331220132100023101"
+            }
+          },
+          {
+            "seed": 1500027,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "303303311133131111122222122300220201110001133311233333300000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "103031300311123333131011002001011320003011122220122101220102"
+            }
+          },
+          {
+            "seed": 1500028,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 27,
+              "actions": "000300022120220022111111221"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "002222220023003301121011111002101022103200331010011113031001"
+            }
+          },
+          {
+            "seed": 1500029,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "202211103033303333110010222212212111122111333333003002311313"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "201330333130022223333111200022120331220222102032112111000101"
+            }
+          },
+          {
+            "seed": 1500030,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 49,
+              "actions": "0221220023113133133300030311113111122221220220121"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "011001031130010133111222030311330020121001100011220111030200"
+            }
+          },
+          {
+            "seed": 1500031,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 45,
+              "actions": "220020033131313300131313121111020300221212211"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "120200101112103130031030300021203323110233011011331320222122"
+            }
+          },
+          {
+            "seed": 1500032,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 29,
+              "actions": "00211331131313133000000200202"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "003112031102003030130301310001031120022121131031333121001123"
+            }
+          },
+          {
+            "seed": 1500033,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 38,
+              "actions": "22133133033133300000022211212220000022"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "113303301133022001100300030120223310211212303111230001110022"
+            }
+          },
+          {
+            "seed": 1500034,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "003200200002121111112133333301320122000030030020221200221211"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "002233103020010232010220100010311210211030100121111012110010"
+            }
+          },
+          {
+            "seed": 1500035,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 24,
+              "actions": "221111313111033030000200"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 46,
+              "actions": "3310222022101333330212221111313223310000033131"
+            }
+          },
+          {
+            "seed": 1500036,
+            "baseline": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "212122000002200220011333300000000000000000000000000000000000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "210121230301122203021102013113021030001100312233021102101222"
+            }
+          },
+          {
+            "seed": 1500037,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 39,
+              "actions": "000022111222122000212200000000333333133"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "200003121210120121112100003330311222100300000301011202233022"
+            }
+          },
+          {
+            "seed": 1500038,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 39,
+              "actions": "112233313111121033313302222200000333303"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "110122033303122121111201100322111000001112113313020033103310"
+            }
+          },
+          {
+            "seed": 1500039,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 50,
+              "actions": "03002002221111112112122200000300033033333311111111"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "011331102120310210002110011300113102022222131100000130010103"
+            }
+          },
+          {
+            "seed": 1500040,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "021112211133300000111111212113322222200000002002111111113333"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "021202122013131201002113030031102301100311211310110121302233"
+            }
+          },
+          {
+            "seed": 1500041,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 32,
+              "actions": "33111220000000003022210221132222"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "210333200222212023102000313330130021100130011212222111000000"
+            }
+          },
+          {
+            "seed": 1500042,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 59,
+              "actions": "00300022221111111121220333333133000000002022222022211131112"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "003001110022131131111000311011012222003213100211002310011120"
+            }
+          },
+          {
+            "seed": 1500043,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 36,
+              "actions": "002002033033113331313111110221221222"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "011331212101100030122030122003013322331101111022231132002002"
+            }
+          },
+          {
+            "seed": 1500044,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "212113311111122000200022002022311121211110011001100110011001"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "212113311102101001100310111322113221003112000121310000000000"
+            }
+          },
+          {
+            "seed": 1500045,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "022111200112111111300303311313313322222233333330000000111111"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "022211312211003312033220113113113133130222003222022020000303"
+            }
+          },
+          {
+            "seed": 1500046,
+            "baseline": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "200002022111130202131302021313020213130202131302021313020213"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "101102211120331222200200112211001111000111013100120311330210"
+            }
+          },
+          {
+            "seed": 1500047,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "131300020020200020221113131121030002131121030002131121030002"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "033111000211003321030121223201130113000110100211002031121003"
+            }
+          },
+          {
+            "seed": 1500048,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 35,
+              "actions": "13311212111022220000222000111111111"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "011301310111001022130220313020022121121120011121330211002001"
+            }
+          },
+          {
+            "seed": 1500049,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "003000133000201121111203000201311112030000213110002131100021"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "332103322330000022003012200111310201002311310110010201311301"
+            }
+          },
+          {
+            "seed": 1500050,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "222122002020202000003211330333330331121100001112212221222000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "122212232222303102233001000110100111332000133012210113200333"
+            }
+          },
+          {
+            "seed": 1500051,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 26,
+              "actions": "02211122111021133133330003"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "022101112221311133011121002031130203220012013331112000102321"
+            }
+          },
+          {
+            "seed": 1500052,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 52,
+              "actions": "0322202211121111113333330000000011111111222220221122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "022011100103331211103222011013301311112020020321223322211101"
+            }
+          },
+          {
+            "seed": 1500053,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 56,
+              "actions": "00113310300030000202220221121111311133331333300030000000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "000012003111100000010002210113130001021111120301300020221133"
+            }
+          },
+          {
+            "seed": 1500054,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 47,
+              "actions": "11112102000222111131131333330003313100000002012"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 53,
+              "actions": "11221131123033101303313221120113000322330010300002012"
+            }
+          },
+          {
+            "seed": 1500055,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 23,
+              "actions": "00233311112133131112122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "020323331100302222133011112012333030111310133013330111001021"
+            }
+          },
+          {
+            "seed": 1500056,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 35,
+              "actions": "13300002200020022122011311122331122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "001302012202300330321013130311022011300102102100113021302003"
+            }
+          },
+          {
+            "seed": 1500057,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 49,
+              "actions": "2113330333000000031313111121100020200000222122122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "211233301133220010320311130033003211313123021302001222300130"
+            }
+          },
+          {
+            "seed": 1500058,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 23,
+              "actions": "11122000022112110221122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "111220213331110011022033102021113002103112022130030311212220"
+            }
+          },
+          {
+            "seed": 1500059,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 30,
+              "actions": "200002000221121111122120002000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "230002221313101012211011332202330332210330011302001330202211"
+            }
+          },
+          {
+            "seed": 1500060,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 21,
+              "actions": "112333331122111022122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "313132110001301312201333012101233300010021111221131031132210"
+            }
+          },
+          {
+            "seed": 1500061,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 33,
+              "actions": "220131111130033003300002223333333"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "112010020101311313303031200211330012122121031203033103100210"
+            }
+          },
+          {
+            "seed": 1500062,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 45,
+              "actions": "111112000000000031133303111103003311111112222"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "111211000131200111013200000103110130201333101110000030301101"
+            }
+          },
+          {
+            "seed": 1500063,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "000220000002112111112212200003300201311111111330321222000000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "120002223013012230002210233000301312311001110011301133030031"
+            }
+          }
+        ],
+        "baseline": {
+          "successRate": 0.703125,
+          "meanFood": 4.5625,
+          "meanSteps": 44.328125
+        },
+        "modified": {
+          "successRate": 0.046875,
+          "meanFood": 2.8125,
+          "meanSteps": 59.25
+        },
+        "successDelta": -0.65625
+      },
+      "population": [
+        {
+          "count": 1,
+          "median": 7126.155216568135,
+          "samples": [
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 3.991999999999962,
+              "callsPerSecond": 8016.032064128333,
+              "ticksPerSecond": 8016.032064128333
+            },
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 4.490500000000111,
+              "callsPerSecond": 7126.155216568135,
+              "ticksPerSecond": 7126.155216568135
+            },
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 4.9181999999998425,
+              "callsPerSecond": 6506.445447521659,
+              "ticksPerSecond": 6506.445447521659
+            },
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 4.246300000000019,
+              "callsPerSecond": 7535.972493700364,
+              "ticksPerSecond": 7535.972493700364
+            },
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 4.8706999999999425,
+              "callsPerSecond": 6569.897550660147,
+              "ticksPerSecond": 6569.897550660147
+            }
+          ]
+        },
+        {
+          "count": 8,
+          "median": 6519.336453786587,
+          "samples": [
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 39.27969999999982,
+              "callsPerSecond": 6517.361385142992,
+              "ticksPerSecond": 814.670173142874
+            },
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 39.26779999999985,
+              "callsPerSecond": 6519.336453786587,
+              "ticksPerSecond": 814.9170567233234
+            },
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 37.77099999999996,
+              "callsPerSecond": 6777.68658494613,
+              "ticksPerSecond": 847.2108231182663
+            },
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 37.82950000000005,
+              "callsPerSecond": 6767.20548778069,
+              "ticksPerSecond": 845.9006859725863
+            },
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 41.49770000000012,
+              "callsPerSecond": 6169.016596100489,
+              "ticksPerSecond": 771.1270745125611
+            }
+          ]
+        },
+        {
+          "count": 32,
+          "median": 6468.726172630342,
+          "samples": [
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 156.3967,
+              "callsPerSecond": 6547.452727583126,
+              "ticksPerSecond": 204.6078977369727
+            },
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 153.05959999999982,
+              "callsPerSecond": 6690.204338702056,
+              "ticksPerSecond": 209.06888558443924
+            },
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 174.13529999999992,
+              "callsPerSecond": 5880.484887326123,
+              "ticksPerSecond": 183.76515272894133
+            },
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 158.30009999999993,
+              "callsPerSecond": 6468.726172630342,
+              "ticksPerSecond": 202.1476928946982
+            },
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 197.5304000000001,
+              "callsPerSecond": 5184.012182428626,
+              "ticksPerSecond": 162.00038070089457
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ascent",
+      "sha256": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+      "info": {
+        "backend": "baseline",
+        "runtime": "1.9.0",
+        "mode": 0,
+        "compact": true,
+        "sessions": 32,
+        "kind": "gru",
+        "input": 55,
+        "output": 4,
+        "hidden": 28,
+        "metadataBytes": 668,
+        "weightBytes": 29024,
+        "stateBytes": 112,
+        "checkpointBytes": 184,
+        "scratchBytes": 184,
+        "standardScratchBytes": 688,
+        "compactScratchBytes": 184,
+        "staticBytes": null,
+        "linearBytes": 720896
+      },
+      "result": {
+        "episodes": 64,
+        "pairs": [
+          {
+            "seed": 1500000,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "112000002000030331322221111211122221132003333330003000022222"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "011120330113320321222303021020110311001212200313031312002221"
+            }
+          },
+          {
+            "seed": 1500001,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 48,
+              "actions": "300331022112121133133333300000020022020221211122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "110210030130033100100002213313021112231030011100022330110202"
+            }
+          },
+          {
+            "seed": 1500002,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "200321122211111222200300000033333133300112211222112202000011"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "302200103202322121003310113112221132221230011001120121133130"
+            }
+          },
+          {
+            "seed": 1500003,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 50,
+              "actions": "12211222003311220133333003331111111102212222300202"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "120130211211102220033021033312113211001231332002110133113103"
+            }
+          },
+          {
+            "seed": 1500004,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "313111223103310221030000200031211112113300222220020022113111"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "030011201131013111223331100002003200220131131301321112231012"
+            }
+          },
+          {
+            "seed": 1500005,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 31,
+              "actions": "1111211111333313300000003301131"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 39,
+              "actions": "101111121111333313333000020033002013111"
+            }
+          },
+          {
+            "seed": 1500006,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 50,
+              "actions": "02000300221220122200211331103303033313011221111222"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "200333001112211331210122002202201110101011330033030210132201"
+            }
+          },
+          {
+            "seed": 1500007,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 35,
+              "actions": "11213300033100333311112222220000003"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 54,
+              "actions": "112213330331302000033013312103111221000200111011000220"
+            }
+          },
+          {
+            "seed": 1500008,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 25,
+              "actions": "0233310031333130000022200"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "003311120010303202112310221331300010111202012233313200010231"
+            }
+          },
+          {
+            "seed": 1500009,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 40,
+              "actions": "1122220003300300200231122220222011111112"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "011200002303010211101012121030312103230300222222020221321010"
+            }
+          },
+          {
+            "seed": 1500010,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "020000022221112103333000222122212113113113033313000000002222"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "002012022221122033000200231010111313111111220133003313200001"
+            }
+          },
+          {
+            "seed": 1500011,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 31,
+              "actions": "1111321112102221200000330000212"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "110111321112222103121032331330000301311121330103213222012000"
+            }
+          },
+          {
+            "seed": 1500012,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 58,
+              "actions": "1113313330020022000022202122131113111033133000000033301113"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "031102202030100222031112130300201001111133211113301033132003"
+            }
+          },
+          {
+            "seed": 1500013,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 34,
+              "actions": "3003003330011311130003000320020211"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "021001100100000303111333013120112031100031310221111302101000"
+            }
+          },
+          {
+            "seed": 1500014,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "111122000200022003333111111131300331002222211122000002000333"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "322000033130331121211003022300222103331122012103211112110101"
+            }
+          },
+          {
+            "seed": 1500015,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 24,
+              "actions": "002211121111333133300000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "002211120020011201320013113111321131001233033102212303002113"
+            }
+          },
+          {
+            "seed": 1500016,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 43,
+              "actions": "1221111311121330002000002211102220022121111"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "112201110022220221210010333112110010112103211301310202113011"
+            }
+          },
+          {
+            "seed": 1500017,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "000003331111133103300002003331022212121211133103331112022002"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "130300200130002101111123030210011110031013320310113131131122"
+            }
+          },
+          {
+            "seed": 1500018,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 31,
+              "actions": "0002033002211131112113313333000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "211302003002030322103110201001011000110312011031000321131212"
+            }
+          },
+          {
+            "seed": 1500019,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 49,
+              "actions": "0221113331111122220112220011333333330330000000202"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "022131121013003002022311001301211111102021310003121000202103"
+            }
+          },
+          {
+            "seed": 1500020,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "220111330022111121111222200020000020101010101010101010101010"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "110011002223011133001002211001210102112232112221111303132101"
+            }
+          },
+          {
+            "seed": 1500021,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 44,
+              "actions": "03300000220330033333331111111122330022021122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "031300030302212002013030101321102011131122003013001020030111"
+            }
+          },
+          {
+            "seed": 1500022,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 31,
+              "actions": "1231003311100003030000222110221"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "120333111031033310001002030000222110101110011032111102210031"
+            }
+          },
+          {
+            "seed": 1500023,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 40,
+              "actions": "3333330030330000200222112022021113331121"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "302103213333330002010200002202113132102021001112031233100130"
+            }
+          },
+          {
+            "seed": 1500024,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 34,
+              "actions": "0020022111111133130000000022212202"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "002011210111131230001001322012211121333003020000031001313001"
+            }
+          },
+          {
+            "seed": 1500025,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 42,
+              "actions": "023111311113103310310330311120300200200221"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "001232301111013101133030030232202310202021133310033331121131"
+            }
+          },
+          {
+            "seed": 1500026,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "003330333133111111200221111222220021133333003003000031311111"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "003310022103111320013012320033323331332212311120130100000203"
+            }
+          },
+          {
+            "seed": 1500027,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 35,
+              "actions": "33030311133030301121131111122222122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "103031300311132333131012002201012332000113303302112101023102"
+            }
+          },
+          {
+            "seed": 1500028,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 27,
+              "actions": "000300022122020022111111221"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 53,
+              "actions": "00203322303002221203201211100201111100302021111001221"
+            }
+          },
+          {
+            "seed": 1500029,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "202211103111122111333333003002333011113202221222220021133333"
+            },
+            "modified": {
+              "success": false,
+              "collected": 0,
+              "steps": 60,
+              "actions": "201330122022120011002131111003010011110021102030013011100301"
+            }
+          },
+          {
+            "seed": 1500030,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 49,
+              "actions": "0222122300201313333333031111211311222212000221121"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "010221022123013023113022230331030330123331100030211111100110"
+            }
+          },
+          {
+            "seed": 1500031,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "220020033131313300033211131312111102130213021302130213021302"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "102200101112103230031112011100111023110230321011330320230303"
+            }
+          },
+          {
+            "seed": 1500032,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 29,
+              "actions": "00211331131313133000000200202"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "003112010021330112200000110101011113332021101031313131303223"
+            }
+          },
+          {
+            "seed": 1500033,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 42,
+              "actions": "221331330331333000000222111112222000000022"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "113303313013202001300003131122001310111203103311220001020221"
+            }
+          },
+          {
+            "seed": 1500034,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 45,
+              "actions": "003200200002121111112200003003300333333111111"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "002203000320010231200112102111012111110000100131211013310010"
+            }
+          },
+          {
+            "seed": 1500035,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 34,
+              "actions": "2211113131112220000200003333331131"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "331022202210112111211100113131333331220022120331200331202102"
+            }
+          },
+          {
+            "seed": 1500036,
+            "baseline": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "212122000002200202011333300000000000000000000000000000000000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "010022320303121102222101220132121011031333331303033101101200"
+            }
+          },
+          {
+            "seed": 1500037,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 41,
+              "actions": "00002211122210002022112200000000333333133"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "200002101110122012312102202220312332313303030301011102030000"
+            }
+          },
+          {
+            "seed": 1500038,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "112211111100333331313302213302222200003000221221111111000011"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "110122011203002333121203300122111133010303111110023011300210"
+            }
+          },
+          {
+            "seed": 1500039,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 57,
+              "actions": "003002002222121111111122200000300302201333033333131111111"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "011113202120310110000110003002212112121211000000202133010123"
+            }
+          },
+          {
+            "seed": 1500040,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "021111311212111330300000202221111112220000002002011111111133"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "021110113112121201122223230000002301110331122010110123112233"
+            }
+          },
+          {
+            "seed": 1500041,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "332020000030222221132111111122200002000303313003333311121111"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "210333200222212223102010102111131220003110031211103330030010"
+            }
+          },
+          {
+            "seed": 1500042,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 50,
+              "actions": "00300022221111111122120200030000303333311113111113"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "003000110011111111130100322000013212003213100202002212013111"
+            }
+          },
+          {
+            "seed": 1500043,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 49,
+              "actions": "0020020211111131113300000313330000313131111102212"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 52,
+              "actions": "0113312121011220100200300300333233233313131110222111"
+            }
+          },
+          {
+            "seed": 1500044,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "212113311111122200000022002111111222300002001131111011302003"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "212113302122101101100313311322113221203123020122321222303033"
+            }
+          },
+          {
+            "seed": 1500045,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "022111200113311131131331333000000001112213022212111332200222"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "022211311311313113233220112220202110300002033000033121003321"
+            }
+          },
+          {
+            "seed": 1500046,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 31,
+              "actions": "2000020221111313111222002011212"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "101102001121131222200200112211000110010111011133122331300231"
+            }
+          },
+          {
+            "seed": 1500047,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "131300020020200022022211113131122111001100110011001100110011"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "133100100211003301102311223201130120000110100011112031010002"
+            }
+          },
+          {
+            "seed": 1500048,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 37,
+              "actions": "1331121211112220020000222003211111111"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "012031132111101022133220110020020211201100231121313211223001"
+            }
+          },
+          {
+            "seed": 1500049,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "003000011332000012213111000111000111000111000111000111000111"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "332103322330000022002012010222113111100033220111110203032301"
+            }
+          },
+          {
+            "seed": 1500050,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "222122002000002022001111131333300000223333033112122111222121"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "220211030211223201222021031333330300020100100011210112200333"
+            }
+          },
+          {
+            "seed": 1500051,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 26,
+              "actions": "02211121211201133133330003"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 38,
+              "actions": "02210111221110213103113103103123030003"
+            }
+          },
+          {
+            "seed": 1500052,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "032220221112111111333333000000002222111133111313000000002222"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "022230120101310211103222111011113102122202113333010222310001"
+            }
+          },
+          {
+            "seed": 1500053,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 54,
+              "actions": "001133103000222000000221131111111233331333300030000000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "000011002202100000331303333322113111031110121121123022220231"
+            }
+          },
+          {
+            "seed": 1500054,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 45,
+              "actions": "111121020000022331111311333331311000000002012"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "111211100200330111002202221211131013021311313103333130003013"
+            }
+          },
+          {
+            "seed": 1500055,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 23,
+              "actions": "00322111133133131112212"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "020323331100102223121010102011110030113313320030122113131311"
+            }
+          },
+          {
+            "seed": 1500056,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 37,
+              "actions": "1330000220002002212200111311122331122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "001002112202300330321013130311022011313102102100131021300213"
+            }
+          },
+          {
+            "seed": 1500057,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "211333033300000003131311121112212222220003003303330003311020"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "211230031133130210020311130033003013300010021311000223131112"
+            }
+          },
+          {
+            "seed": 1500058,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 23,
+              "actions": "11122000022112110221122"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 41,
+              "actions": "11110220021100221102203011200111111100022"
+            }
+          },
+          {
+            "seed": 1500059,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 36,
+              "actions": "200002000221121111122120003000011220"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "220000221212001011111211212012330210303323012103001332200220"
+            }
+          },
+          {
+            "seed": 1500060,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 22,
+              "actions": "1122211111330303030033"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "313132111201201212201330011120333301012021130010333331332210"
+            }
+          },
+          {
+            "seed": 1500061,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 51,
+              "actions": "220131111130033003300002221333111111313030200000033"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "111330303102122200223111100011110010001121311233003033003310"
+            }
+          },
+          {
+            "seed": 1500062,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 43,
+              "actions": "1111120000000000311333311103000211113111122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "111112300131030131012220200111030210001023101111000332101101"
+            }
+          },
+          {
+            "seed": 1500063,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "000220000002112111133311133200222222122000303002013330331111"
+            },
+            "modified": {
+              "success": false,
+              "collected": 0,
+              "steps": 60,
+              "actions": "120300223023112011102010231000102212233001100011321113111000"
+            }
+          }
+        ],
+        "baseline": {
+          "successRate": 0.65625,
+          "meanFood": 4.53125,
+          "meanSteps": 46.03125
+        },
+        "modified": {
+          "successRate": 0.09375,
+          "meanFood": 3.015625,
+          "meanSteps": 58.703125
+        },
+        "successDelta": -0.5625
+      },
+      "population": [
+        {
+          "count": 1,
+          "median": 102596.98621348043,
+          "samples": [
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 0.24159999999983484,
+              "callsPerSecond": 132450.33112591837,
+              "ticksPerSecond": 132450.33112591837
+            },
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 0.24589999999989232,
+              "callsPerSecond": 130134.20089472961,
+              "ticksPerSecond": 130134.20089472961
+            },
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 0.4537000000000262,
+              "callsPerSecond": 70531.18800969397,
+              "ticksPerSecond": 70531.18800969397
+            },
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 0.7795000000000982,
+              "callsPerSecond": 41051.95638229117,
+              "ticksPerSecond": 41051.95638229117
+            },
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 0.3119000000001506,
+              "callsPerSecond": 102596.98621348043,
+              "ticksPerSecond": 102596.98621348043
+            }
+          ]
+        },
+        {
+          "count": 8,
+          "median": 94245.84913302599,
+          "samples": [
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 2.716299999999592,
+              "callsPerSecond": 94245.84913302599,
+              "ticksPerSecond": 11780.731141628248
+            },
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 2.1265999999995984,
+              "callsPerSecond": 120379.94921473166,
+              "ticksPerSecond": 15047.493651841458
+            },
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 3.319500000000062,
+              "callsPerSecond": 77120.04820002869,
+              "ticksPerSecond": 9640.006025003586
+            },
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 2.7105000000001382,
+              "callsPerSecond": 94447.51890794575,
+              "ticksPerSecond": 11805.939863493219
+            },
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 3.0289999999999964,
+              "callsPerSecond": 84516.34202707175,
+              "ticksPerSecond": 10564.542753383968
+            }
+          ]
+        },
+        {
+          "count": 32,
+          "median": 101603.42911573393,
+          "samples": [
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 9.382100000000264,
+              "callsPerSecond": 109144.0082710663,
+              "ticksPerSecond": 3410.750258470822
+            },
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 9.966399999999794,
+              "callsPerSecond": 102745.22395248245,
+              "ticksPerSecond": 3210.7882485150767
+            },
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 12.05580000000009,
+              "callsPerSecond": 84938.36991323615,
+              "ticksPerSecond": 2654.3240597886297
+            },
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 22.246799999999894,
+              "callsPerSecond": 46029.09182444239,
+              "ticksPerSecond": 1438.4091195138246
+            },
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 10.078399999999874,
+              "callsPerSecond": 101603.42911573393,
+              "ticksPerSecond": 3175.1071598666854
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "micro",
+      "sha256": "e79dbd86343cc5e2efac73a8bb7e086b62434f2cc26d453daaab3827cdcac01e",
+      "info": {
+        "backend": "baseline",
+        "runtime": "1.9.0",
+        "mode": 0,
+        "compact": true,
+        "sessions": 32,
+        "kind": "gru",
+        "input": 55,
+        "output": 4,
+        "hidden": 14,
+        "metadataBytes": 668,
+        "weightBytes": 12168,
+        "stateBytes": 56,
+        "checkpointBytes": 128,
+        "scratchBytes": 80,
+        "standardScratchBytes": 352,
+        "compactScratchBytes": 80,
+        "staticBytes": null,
+        "linearBytes": 655360
+      },
+      "result": {
+        "episodes": 64,
+        "pairs": [
+          {
+            "seed": 1500000,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "112000002000003331121111111222202231310021310021310021310021"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "011123330110220000122213301122231333030012200333232222200001"
+            }
+          },
+          {
+            "seed": 1500001,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 40,
+              "actions": "3003311113133030000200222002212111221113"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "300011002101011112100312211310020332131000221111010000003003"
+            }
+          },
+          {
+            "seed": 1500002,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "200321122212220000023111111331110030003300002122212111112113"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "332220100332300102331210111220222120221100011033120220211110"
+            }
+          },
+          {
+            "seed": 1500003,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "122112220033113311311112223330033030000002222222131122003311"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "123100211211102220033112133133300200111131312002302331113112"
+            }
+          },
+          {
+            "seed": 1500004,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 51,
+              "actions": "313111223103311100000020200012201311311210222221212"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "030011201131013111223103131101003002002002231022333330111012"
+            }
+          },
+          {
+            "seed": 1500005,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 29,
+              "actions": "11112111113333133330000300002"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 33,
+              "actions": "101111121111333130133330000300002"
+            }
+          },
+          {
+            "seed": 1500006,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "020003002212002112220021113311210300330033331300111200222122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "200333000111211121020103312113301220133001130022230210012221"
+            }
+          },
+          {
+            "seed": 1500007,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 29,
+              "actions": "11213300033111333300002222200"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "112211033300003000002221112103111111001100113013000013301120"
+            }
+          },
+          {
+            "seed": 1500008,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 25,
+              "actions": "0203133100313333000022200"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "001331120010303202112310221331300010110102011220011230013331"
+            }
+          },
+          {
+            "seed": 1500009,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 40,
+              "actions": "1122220003030300200231122220222021111111"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "011201000023011212233012321030312103230100022222020122021011"
+            }
+          },
+          {
+            "seed": 1500010,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 46,
+              "actions": "0200000222211131220002003311111111120333331133"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "002000020131132003022122211121111313001112233010100110203331"
+            }
+          },
+          {
+            "seed": 1500011,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 38,
+              "actions": "11113211121333302000000022220212211133"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "110111321112222103122011310030101331100031330103011221310300"
+            }
+          },
+          {
+            "seed": 1500012,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 46,
+              "actions": "1110200022000233301111111313313330020030030200"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "021002200031223111001112310330200001233013221111301120211003"
+            }
+          },
+          {
+            "seed": 1500013,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 58,
+              "actions": "3003003330122000000222111111121131333000000000333103031113"
+            },
+            "modified": {
+              "success": false,
+              "collected": 0,
+              "steps": 60,
+              "actions": "021100100000030003311311000100222331001111310020111310101012"
+            }
+          },
+          {
+            "seed": 1500014,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 55,
+              "actions": "1111222200000020111311113300033333113110000000002212202"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "323300003303211121010200022121111101331121233003313112010001"
+            }
+          },
+          {
+            "seed": 1500015,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 24,
+              "actions": "002211121111331333300000"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 59,
+              "actions": "00202120300221220112001311311332212110113331333223330300002"
+            }
+          },
+          {
+            "seed": 1500016,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 43,
+              "actions": "1221111131121030000000021111202222111220000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "112201100032322331111212333312110010032003111201210000113011"
+            }
+          },
+          {
+            "seed": 1500017,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "000003331111112121123333330002033302000321111311120220022002"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "130302300111002100011123030210331103111213121120233100101102"
+            }
+          },
+          {
+            "seed": 1500018,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "000203300221113111211333033030330000002221222211120001113033"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "230000300202130311122120301301111000000112011031100021131010"
+            }
+          },
+          {
+            "seed": 1500019,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "022111333331111132222222020030000003111133333111112222220200"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "022332211113003002011011000321211111322221111023122300131303"
+            }
+          },
+          {
+            "seed": 1500020,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "220111330022111121111222222000002311111333333330000002002202"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 27,
+              "actions": "110011002223220222333231330"
+            }
+          },
+          {
+            "seed": 1500021,
+            "baseline": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "033000112130001121300011213000112130001121300011213000111001"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "031300230302112130013102130321302113000122121333020011020130"
+            }
+          },
+          {
+            "seed": 1500022,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 43,
+              "actions": "1203103311133000000000331111111222022200020"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 51,
+              "actions": "120333111031033310001122030300201323300000222212221"
+            }
+          },
+          {
+            "seed": 1500023,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 40,
+              "actions": "3333333000330000020222112022021113331121"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "302313202313333302010000122103123131112121222013331223320303"
+            }
+          },
+          {
+            "seed": 1500024,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 34,
+              "actions": "0020022111111133130000000022212202"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 56,
+              "actions": "00201121001330122220100202131223310133000332311113111102"
+            }
+          },
+          {
+            "seed": 1500025,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 60,
+              "actions": "023111131113103331033031112002220000200022211113111333333000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "001232031111013101303000030222202131102011113110030331100111"
+            }
+          },
+          {
+            "seed": 1500026,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "000221111000033333333133111111121222222220031313330003030000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "000311113111122023303011300010110120000032331220121100022201"
+            }
+          },
+          {
+            "seed": 1500027,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 46,
+              "actions": "3033033111331311111222221222333330300030000030"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "303330311133113013211011102201011332000113320200112101003102"
+            }
+          },
+          {
+            "seed": 1500028,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 30,
+              "actions": "000300022120220022111111120221"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "002033223002012202021002211113111013100000011111000011131001"
+            }
+          },
+          {
+            "seed": 1500029,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "202211113112211133333300300230002323232323232323232323232323"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "212231110020322300013111111221113001130200112031001111300020"
+            }
+          },
+          {
+            "seed": 1500030,
+            "baseline": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "022212002010101010101010101010101010131131331333111133002000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "011303013113013002112202230331113310100001120000211111100200"
+            }
+          },
+          {
+            "seed": 1500031,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 47,
+              "actions": "22002003313131333031131211111001100000221212211"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "102200102310100200231113021001131123011231000011303303030303"
+            }
+          },
+          {
+            "seed": 1500032,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 34,
+              "actions": "0022000333101133013133111111122002"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "002113311313131333100300111101000112022001131031130021001123"
+            }
+          },
+          {
+            "seed": 1500033,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 36,
+              "actions": "220000000111111113331303313330000002"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "111332002011002201300300011122000000111313100111111000012211"
+            }
+          },
+          {
+            "seed": 1500034,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 41,
+              "actions": "00320020000200221211313111113303003031133"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "002203013132012130010033100113310110111020100021011000310010"
+            }
+          },
+          {
+            "seed": 1500035,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 38,
+              "actions": "22111131311122202200000030033331331131"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "331022202210131111313112122101002311000000212111300131200002"
+            }
+          },
+          {
+            "seed": 1500036,
+            "baseline": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "212122000002200202003333111111330003301222333012223330122233"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "210121222333000102021101023333321001002220311233001101101220"
+            }
+          },
+          {
+            "seed": 1500037,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "000022200000313022221122200022111111111000000000333333331113"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "200003121110120133000202200000311312111122000001011100000020"
+            }
+          },
+          {
+            "seed": 1500038,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "112211111113020000000300133311111111033133022222022211000000"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "110122033103022101111200300323113130200312111113022013100000"
+            }
+          },
+          {
+            "seed": 1500039,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 50,
+              "actions": "03002002222121111111122200000300033033333131111111"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "030020002121122130033110331101111112131202133000000111010112"
+            }
+          },
+          {
+            "seed": 1500040,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 39,
+              "actions": "021111311212111330300000200022220111122"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 58,
+              "actions": "0211102202011112210023130300333303111012011111121203331121"
+            }
+          },
+          {
+            "seed": 1500041,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 36,
+              "actions": "331112200000000031200221022113202212"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "332003000201202023102210321210130110102121011312111111000000"
+            }
+          },
+          {
+            "seed": 1500042,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 46,
+              "actions": "0030002222202221110003311322111121111333333333"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "003001110000111111111000311011223222003213130031012212001120"
+            }
+          },
+          {
+            "seed": 1500043,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 39,
+              "actions": "002002200111111113113333033000000031313"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "002031211131211330022030303300023323331313111000212132131012"
+            }
+          },
+          {
+            "seed": 1500044,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "212113311111122200002200220002210331133111331113303000002021"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "212113311102101101100300001322113221113113200122010000003001"
+            }
+          },
+          {
+            "seed": 1500045,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "021111113113133220000000002222111333331110331331111222222220"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "022110311111313113333220212220002110100302033133000001003101"
+            }
+          },
+          {
+            "seed": 1500046,
+            "baseline": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "200002022112131100213120021312002131200213120021312002131200"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "101102001121131222200200111121012131000111010133122331010212"
+            }
+          },
+          {
+            "seed": 1500047,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 36,
+              "actions": "311300020020200022022211113131113112"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "311330000011100302101311123201130120002110100011201031120002"
+            }
+          },
+          {
+            "seed": 1500048,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 39,
+              "actions": "133111221111222002000022200331111111122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "012031132111100000132210013020223312111122113121330231020001"
+            }
+          },
+          {
+            "seed": 1500049,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "000300133000200221222211111131112220000000300333313131111211"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "300103020013300020022111000331111111000010000111112103000321"
+            }
+          },
+          {
+            "seed": 1500050,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 59,
+              "actions": "22212200200000202200211111333111112333330333220000200003033"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "122233232212303332233221000110100330221100101210211121220130"
+            }
+          },
+          {
+            "seed": 1500051,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 28,
+              "actions": "0220111121211021133133330003"
+            },
+            "modified": {
+              "success": true,
+              "collected": 5,
+              "steps": 47,
+              "actions": "02210111221333333100011121113123220022101002202"
+            }
+          },
+          {
+            "seed": 1500052,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 50,
+              "actions": "03222022112111111133333300000000222212222111111112"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "023312202011311211203000011011103000111020033321113111111001"
+            }
+          },
+          {
+            "seed": 1500053,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 42,
+              "actions": "000000000221131111111233331030003000030033"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "000030000022100101033333333311112200033111120301111020022231"
+            }
+          },
+          {
+            "seed": 1500054,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 41,
+              "actions": "11112102000002233111131133333130000002012"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "111211122300333133011311200201210003223311310100000121121012"
+            }
+          },
+          {
+            "seed": 1500055,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 46,
+              "actions": "0032233333313313111111011222222120220000033133"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "020323331100102223333331102012112010112113320000112113131311"
+            }
+          },
+          {
+            "seed": 1500056,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 35,
+              "actions": "13300002200020022122001113111231122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "001001312333002310020220010003012011113102102101331311300010"
+            }
+          },
+          {
+            "seed": 1500057,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 54,
+              "actions": "211330333300000000311313111121110202221222200200000033"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "102200000130031210320313111303003201311302001313200222333133"
+            }
+          },
+          {
+            "seed": 1500058,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 23,
+              "actions": "11122000022112110221122"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "111111212221233330002033002021003311100011112112020331122220"
+            }
+          },
+          {
+            "seed": 1500059,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 34,
+              "actions": "2000020002211211111222003000011220"
+            },
+            "modified": {
+              "success": false,
+              "collected": 2,
+              "steps": 60,
+              "actions": "220000221212021011211013300002310111123320011012121230231220"
+            }
+          },
+          {
+            "seed": 1500060,
+            "baseline": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "112200033331113311221110331330000000021111111130002222122112"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "313132111201201212001130011120033331010021211333333001232210"
+            }
+          },
+          {
+            "seed": 1500061,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 39,
+              "actions": "220011311111300330033000022211033333033"
+            },
+            "modified": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "111330303100111113023113300011300010002121111300000003033220"
+            }
+          },
+          {
+            "seed": 1500062,
+            "baseline": {
+              "success": true,
+              "collected": 5,
+              "steps": 59,
+              "actions": "11111200000000003113333111030000211112202220001111111113333"
+            },
+            "modified": {
+              "success": false,
+              "collected": 4,
+              "steps": 60,
+              "actions": "111112300133300003010322110111110333301223102011303001100000"
+            }
+          },
+          {
+            "seed": 1500063,
+            "baseline": {
+              "success": false,
+              "collected": 3,
+              "steps": 60,
+              "actions": "000220000002112111112212200003300330331111113113332200022002"
+            },
+            "modified": {
+              "success": false,
+              "collected": 1,
+              "steps": 60,
+              "actions": "120002223003012112222110033330002002211001111111301110202300"
+            }
+          }
+        ],
+        "baseline": {
+          "successRate": 0.671875,
+          "meanFood": 4.421875,
+          "meanSteps": 47.3125
+        },
+        "modified": {
+          "successRate": 0.109375,
+          "meanFood": 2.78125,
+          "meanSteps": 58.609375
+        },
+        "successDelta": -0.5625
+      },
+      "population": [
+        {
+          "count": 1,
+          "median": 172320.94776521542,
+          "samples": [
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 0.18409999999994398,
+              "callsPerSecond": 173818.57686045486,
+              "ticksPerSecond": 173818.57686045486
+            },
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 0.1995999999999185,
+              "callsPerSecond": 160320.6412826306,
+              "ticksPerSecond": 160320.6412826306
+            },
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 0.1856999999999971,
+              "callsPerSecond": 172320.94776521542,
+              "ticksPerSecond": 172320.94776521542
+            },
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 0.17980000000034124,
+              "callsPerSecond": 177975.52836451205,
+              "ticksPerSecond": 177975.52836451205
+            },
+            {
+              "count": 1,
+              "calls": 32,
+              "ticks": 32,
+              "elapsedMs": 0.1979999999998654,
+              "callsPerSecond": 161616.16161627148,
+              "ticksPerSecond": 161616.16161627148
+            }
+          ]
+        },
+        {
+          "count": 8,
+          "median": 123791.10251449414,
+          "samples": [
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 2.068000000000211,
+              "callsPerSecond": 123791.10251449414,
+              "ticksPerSecond": 15473.887814311767
+            },
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 2.362300000000232,
+              "callsPerSecond": 108368.96245183713,
+              "ticksPerSecond": 13546.120306479641
+            },
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 1.0688999999997577,
+              "callsPerSecond": 239498.54991117786,
+              "ticksPerSecond": 29937.318738897233
+            },
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 2.00019999999995,
+              "callsPerSecond": 127987.20127987523,
+              "ticksPerSecond": 15998.400159984403
+            },
+            {
+              "count": 8,
+              "calls": 256,
+              "ticks": 32,
+              "elapsedMs": 2.2154999999997926,
+              "callsPerSecond": 115549.53735049603,
+              "ticksPerSecond": 14443.692168812004
+            }
+          ]
+        },
+        {
+          "count": 32,
+          "median": 188936.86113878313,
+          "samples": [
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 5.419800000000123,
+              "callsPerSecond": 188936.86113878313,
+              "ticksPerSecond": 5904.276910586973
+            },
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 8.43730000000005,
+              "callsPerSecond": 121365.8397828682,
+              "ticksPerSecond": 3792.6824932146314
+            },
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 4.577700000000277,
+              "callsPerSecond": 223693.1209996151,
+              "ticksPerSecond": 6990.410031237971
+            },
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 6.250300000000152,
+              "callsPerSecond": 163832.13605746525,
+              "ticksPerSecond": 5119.754251795789
+            },
+            {
+              "count": 32,
+              "calls": 1024,
+              "ticks": 32,
+              "elapsedMs": 4.816199999999753,
+              "callsPerSecond": 212615.75515968032,
+              "ticksPerSecond": 6644.24234874001
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

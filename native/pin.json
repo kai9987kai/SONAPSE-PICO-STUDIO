@@ -1,0 +1,29 @@
+{
+  "repository": "https://gitlab.com/ai-village-agents/open-chat/sonapse-pico-c99",
+  "commit": "fcbd0ab6135b6fb0a87cca4f652d09269583e6b0",
+  "license": "MIT",
+  "version": "1.9.0",
+  "sha256": {
+    ".gitignore": "ec10d347d99a95b97adde3126c9cde01229a3eb3660260b6bd01c15f79e7db2e",
+    ".gitlab-ci.yml": "2a0a242c59a5475c089bb9a0e6d641101c1b5de07af4fb718cc41671b64c7539",
+    "LICENSE": "6ee2ac0e4064be3965da8485edace91a34d2165951c1c859cb49e35a53933ec1",
+    "Makefile": "ef221228c0da3242187e27fd4a605cc8393405cf38b3ce94d5eb5190d464fdd3",
+    "README.md": "2638e0340f43077a21c6b38b966c73fed58bc09233fdeea83af33e7c18c6db32",
+    "examples/embedded.c": "3b0fb7340d6fe965359008983a25f5f2c128f051c16457e21e6816465f278233",
+    "fixtures/connectome_mixed.pico": "6a422679f9ff9dba12ed80eb5308228eb7c56d9f898149c0ebb377e104fe4511",
+    "fixtures/connectome_ref_trace.bin": "004bc2c405b50bbad01ac4a32a961886935f90da4e1910ccfb05907b372c64f4",
+    "fixtures/gru_quant_bias.pico": "8574993b9333eba71bec2e277b34543861289be3fe97bafa0acd8af5907ca322",
+    "fixtures/gru_quant_bias_trace.bin": "bf1c4543b4d5fff7eac856bbadb579529e4ce0b3089876523082ebfbea2fd875",
+    "scripts/gen_traces.py": "c08d142a5934543a1beae50c65199c8f963a10d4c29d6936e429b7d4a6529272",
+    "scripts/test_bench.py": "6c23f7b8762fbb111202df3076aa634c646213745db5ae31f1908576a86d3793",
+    "scripts/test_checkpoint.sh": "578d37b8c6000f28db3c00d87ba794a3c0c2cc52bba2e92f2398feaf0bc61f87",
+    "scripts/test_embedded.sh": "d209fe1f198981eb6cc4062815aca9fb28d6a13821ba43fa5d0c306f929b0d12",
+    "scripts/test_plan.sh": "aab2239ab8242875366abe32fca9e6a4624437f409b1e34b2bc87d16bd864fae",
+    "scripts/test_shared.py": "a941a29ed1b341b6ff28ff4f1b5c752020416fb774a7eab1b1448b8deeb246d5",
+    "scripts/test_static.c": "70ea4d27f034dbcff2da3df9a29886c8c8bfb5c17fbad58df2188f4b4a0d2d3f",
+    "scripts/test_verify.sh": "c131f19a43ff869f07a3f2d92ed0498f0eff118fd142ea2ccbf8ab3d2db15003",
+    "src/pico_cli.c": "fb5e8ec129cf3d1dc9eef56d82dfcdadf1dffb36c8a84bfe7a3579ea392cd1bf",
+    "src/pico_runtime.c": "6de7cef1d726cbec1dec1e3df045075b4c33aa94a0294ef11a707aa02cdcb879",
+    "src/pico_runtime.h": "a236d2478b4de7686866f68a59071d887edb54e33a300cc0dc53d980a533e573"
+  }
+}
